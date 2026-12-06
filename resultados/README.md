@@ -50,6 +50,6 @@ mariadb:10.5 and are not part of the 19 images.
 
 | Folder | Contents |
 | --- | --- |
-| `cve/` | CVE analysis with Confine's mapping. `filtro_<method>.csv` lists the blocked system calls of every profile in the input format of Confine's `filterProfileToCve.py`; each `<method>/` folder holds its input and output per image. |
+| `cve/` | CVE analysis with Confine's mapping. `filtro_<method>.csv` lists the blocked system calls of every profile in the input format of Confine's `filterProfileToCve.py`; each `<method>/` folder holds its input and output per image. System calls are written as Python sets, so their order may change between runs; the content and the counts in `cve_resumo.csv` do not. |
 | `diagnostico/` | Profiles and logs used to find the cause of each validation failure, built by allowing candidate system calls (`scripts/diagnostico_remover.py`). |
 | `controlo/` | Profiles of the control experiment with mariadb:10.5, which isolated the effect of the glibc call graph. |
