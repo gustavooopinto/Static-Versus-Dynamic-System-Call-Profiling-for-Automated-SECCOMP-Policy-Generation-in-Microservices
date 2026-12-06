@@ -1,0 +1,104 @@
+runtime: epollcreate failed with 1
+fatal error: runtime: netpollinit failed
+
+goroutine 1 gp=0x20397f6681e0 m=0 mp=0x3493c60 [running, locked to thread]:
+runtime.throw({0x191888f?, 0x20397f702008?})
+	runtime/panic.go:1243 +0x48 fp=0x20397f7d3ab8 sp=0x20397f7d3a88 pc=0x491348
+runtime.netpollinit()
+	runtime/netpoll_epoll.go:41 +0x1aa fp=0x20397f7d3b28 sp=0x20397f7d3ab8 pc=0x45052a
+runtime.netpollGenericInit()
+	runtime/netpoll.go:224 +0x35 fp=0x20397f7d3b40 sp=0x20397f7d3b28 pc=0x44fa55
+internal/poll.runtime_pollServerInit()
+	runtime/netpoll.go:215 +0xf fp=0x20397f7d3b50 sp=0x20397f7d3b40 pc=0x49032f
+sync.(*Once).doSlow(0x0?, 0x20397f7d3bd8?)
+	sync/once.go:78 +0xab fp=0x20397f7d3ba8 sp=0x20397f7d3b50 pc=0x4a252b
+sync.(*Once).Do(...)
+	sync/once.go:69
+internal/poll.(*pollDesc).init(0x20397f7a0260, 0x20397f7a0240)
+	internal/poll/fd_poll_runtime.go:39 +0x3c fp=0x20397f7d3bc8 sp=0x20397f7d3ba8 pc=0x50737c
+internal/poll.(*FD).Init(0x20397f7a0240, {0x18da02a?, 0x20397f7b0080?}, 0xe?)
+	internal/poll/fd_unix.go:66 +0x45 fp=0x20397f7d3be8 sp=0x20397f7d3bc8 pc=0x508025
+os.newFile(0x4, {0x20397f7b0080, 0xe}, 0x1, 0x0)
+	os/file_unix.go:219 +0x178 fp=0x20397f7d3c28 sp=0x20397f7d3be8 pc=0x516ff8
+os.openFileNolog({0x20397f7b0080, 0xe}, 0x0, 0x0)
+	os/file_unix.go:279 +0x1af fp=0x20397f7d3c90 sp=0x20397f7d3c28 pc=0x51724f
+os.OpenFile({0x20397f7b0080, 0xe}, 0x0, 0x0)
+	os/file.go:412 +0x3e fp=0x20397f7d3cc0 sp=0x20397f7d3c90 pc=0x51535e
+os.Open(...)
+	os/file.go:390
+google.golang.org/protobuf/internal/detrand.binaryHash()
+	google.golang.org/protobuf@v1.36.12/internal/detrand/rand.go:46 +0x53 fp=0x20397f7d3d88 sp=0x20397f7d3cc0 pc=0x9e02f3
+google.golang.org/protobuf/internal/detrand.init()
+	google.golang.org/protobuf@v1.36.12/internal/detrand/rand.go:38 +0xf fp=0x20397f7d3d98 sp=0x20397f7d3d88 pc=0x9e028f
+runtime.doInit1(0x333bf40)
+	runtime/proc.go:8154 +0xd5 fp=0x20397f7d3eb8 sp=0x20397f7d3d98 pc=0x465675
+runtime.doInit(...)
+	runtime/proc.go:8121
+runtime.main()
+	runtime/proc.go:269 +0x3b0 fp=0x20397f7d3fe0 sp=0x20397f7d3eb8 pc=0x456d90
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x20397f7d3fe8 sp=0x20397f7d3fe0 pc=0x498b61
+
+goroutine 2 gp=0x20397f668780 m=nil [force gc (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xca fp=0x20397f70cfa8 sp=0x20397f70cf88 pc=0x49146a
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.forcegchelper()
+	runtime/proc.go:387 +0xb3 fp=0x20397f70cfe0 sp=0x20397f70cfa8 pc=0x4570d3
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x20397f70cfe8 sp=0x20397f70cfe0 pc=0x498b61
+created by runtime.init.7 in goroutine 1
+	runtime/proc.go:375 +0x1a
+
+goroutine 3 gp=0x20397f668d20 m=nil [GC sweep wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xca fp=0x20397f70d788 sp=0x20397f70d768 pc=0x49146a
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.bgsweep(0x20397f72c000)
+	runtime/mgcsweep.go:279 +0x94 fp=0x20397f70d7c8 sp=0x20397f70d788 pc=0x43f7b4
+runtime.gcenable.gowrap1()
+	runtime/mgc.go:214 +0x17 fp=0x20397f70d7e0 sp=0x20397f70d7c8 pc=0x486917
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x20397f70d7e8 sp=0x20397f70d7e0 pc=0x498b61
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:214 +0x66
+
+goroutine 4 gp=0x20397f668f00 m=nil [GC scavenge wait]:
+runtime.gopark(0x20397f72c000?, 0x1c54130?, 0x1?, 0x0?, 0x20397f668f00?)
+	runtime/proc.go:474 +0xca fp=0x20397f70df78 sp=0x20397f70df58 pc=0x49146a
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.(*scavengerState).park(0x34917a0)
+	runtime/mgcscavenge.go:425 +0x49 fp=0x20397f70dfa8 sp=0x20397f70df78 pc=0x43d369
+runtime.bgscavenge(0x20397f72c000)
+	runtime/mgcscavenge.go:653 +0x3c fp=0x20397f70dfc8 sp=0x20397f70dfa8 pc=0x43d8bc
+runtime.gcenable.gowrap2()
+	runtime/mgc.go:215 +0x17 fp=0x20397f70dfe0 sp=0x20397f70dfc8 pc=0x4868d7
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x20397f70dfe8 sp=0x20397f70dfe0 pc=0x498b61
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:215 +0xa5
+
+goroutine 17 gp=0x20397f784780 m=nil [GOMAXPROCS updater (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xca fp=0x20397f708788 sp=0x20397f708768 pc=0x49146a
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.updateMaxProcsGoroutine()
+	runtime/proc.go:7146 +0xe7 fp=0x20397f7087e0 sp=0x20397f708788 pc=0x464627
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x20397f7087e8 sp=0x20397f7087e0 pc=0x498b61
+created by runtime.defaultGOMAXPROCSUpdateEnable in goroutine 1
+	runtime/proc.go:7134 +0x37
+
+goroutine 18 gp=0x20397f784960 m=nil [finalizer wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xca fp=0x20397f708e20 sp=0x20397f708e00 pc=0x49146a
+runtime.runFinalizers()
+	runtime/mfinal.go:210 +0x107 fp=0x20397f708fe0 sp=0x20397f708e20 pc=0x4308c7
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x20397f708fe8 sp=0x20397f708fe0 pc=0x498b61
+created by runtime.createfing in goroutine 1
+	runtime/mfinal.go:172 +0x3d

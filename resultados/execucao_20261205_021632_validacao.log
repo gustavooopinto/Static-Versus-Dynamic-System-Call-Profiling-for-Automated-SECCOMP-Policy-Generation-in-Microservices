@@ -1,0 +1,41 @@
+== 2026-12-05 02:16:32 | Etapa: validacao | Imagens: nginx httpd redis postgres mysql mariadb memcached mongo caddy traefik registry influxdb tomcat zookeeper cassandra rabbitmq wordpress node python | Treino: 60s | Log: resultados/execucao_20261205_021632_validacao.log
+---- Validação com a carga de teste
+  nginx      estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  nginx      dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  httpd      estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  httpd      dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  redis      estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  redis      dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  postgres   estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  postgres   dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  mysql      estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  mysql      dinamico  arranque=running  teste=0   final=running  eperm=1   -> OK
+  mariadb    estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  mariadb    dinamico  arranque=running  teste=1   final=running  eperm=0   -> FALHA
+  memcached  estatico  arranque=created  teste=-   final=-        eperm=0   -> FALHA
+  memcached  dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  mongo      estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  mongo      dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  caddy      estatico  arranque=created  teste=-   final=-        eperm=0   -> FALHA
+  caddy      dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  traefik    estatico  arranque=created  teste=-   final=-        eperm=0   -> FALHA
+  traefik    dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  registry   estatico  arranque=created  teste=-   final=-        eperm=0   -> FALHA
+  registry   dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  influxdb   estatico  arranque=exited   teste=-   final=-        eperm=1   -> FALHA
+  influxdb   dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  tomcat     estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  tomcat     dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  zookeeper  estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  zookeeper  dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  cassandra  estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  cassandra  dinamico  arranque=running  teste=2   final=running  eperm=6   -> FALHA
+  rabbitmq   estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  rabbitmq   dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  wordpress  estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  wordpress  dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  node       estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  node       dinamico  arranque=running  teste=1   final=running  eperm=2   -> FALHA
+  python     estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  python     dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+== 2026-12-05 02:34:39 | Concluído. Log: resultados/execucao_20261205_021632_validacao.log

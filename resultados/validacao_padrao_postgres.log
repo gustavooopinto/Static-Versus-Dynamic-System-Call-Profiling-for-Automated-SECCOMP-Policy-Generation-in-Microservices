@@ -1,0 +1,54 @@
+The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.utf8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are enabled.
+
+fixing permissions on existing directory /var/lib/postgresql/19/docker ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Etc/UTC
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+initdb: warning: enabling "trust" authentication for local connections
+syncing data to disk ... ok
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+
+
+Success. You can now start the database server using:
+
+    pg_ctl -D /var/lib/postgresql/19/docker -l logfile start
+
+waiting for server to start....2026-12-05 16:58:37.232 UTC [53] LOG:  starting PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-05 16:58:37.243 UTC [53] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-05 16:58:37.271 UTC [58] LOG:  database system was shut down at 2026-12-05 16:58:36 UTC
+2026-12-05 16:58:37.283 UTC [53] LOG:  database system is ready to accept connections
+ done
+server started
+
+/usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+
+waiting for server to shut down...2026-12-05 16:58:37.362 UTC [53] LOG:  received fast shutdown request
+.2026-12-05 16:58:37.370 UTC [53] LOG:  aborting any active transactions
+2026-12-05 16:58:37.373 UTC [53] LOG:  background worker "logical replication launcher" (PID 61) exited with exit code 1
+2026-12-05 16:58:37.373 UTC [56] LOG:  shutting down
+2026-12-05 16:58:37.382 UTC [56] LOG:  checkpoint starting: shutdown fast
+2026-12-05 16:58:37.434 UTC [56] LOG:  checkpoint complete: shutdown fast: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.016 s, sync=0.008 s, total=0.061 s; sync files=2, longest=0.005 s, average=0.004 s; distance=0 kB, estimate=0 kB; lsn=0/0175F610, redo lsn=0/0175F610
+2026-12-05 16:58:37.459 UTC [53] LOG:  database system is shut down
+ done
+server stopped
+
+PostgreSQL init process complete; ready for start up.
+
+2026-12-05 16:58:37.503 UTC [1] LOG:  starting PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-05 16:58:37.516 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-05 16:58:37.520 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-12-05 16:58:37.540 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-05 16:58:37.560 UTC [71] LOG:  database system was shut down at 2026-12-05 16:58:37 UTC
+2026-12-05 16:58:37.572 UTC [1] LOG:  database system is ready to accept connections

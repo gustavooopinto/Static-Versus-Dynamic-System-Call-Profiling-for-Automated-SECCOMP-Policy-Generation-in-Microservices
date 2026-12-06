@@ -1,0 +1,1 @@
+{ "caddy": {"enable": "true", "image-name": "caddy", "image-url": "caddy:fixa"} }

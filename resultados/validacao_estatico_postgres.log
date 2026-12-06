@@ -1,0 +1,92 @@
+runtime: eventfd failed with 18446744073709551615
+fatal error: runtime: eventfd failed
+
+goroutine 1 gp=0xc000002380 m=0 mp=0x592fa0 [running, locked to thread]:
+runtime.throw({0x4d72b4?, 0x200000003?})
+	runtime/panic.go:1101 +0x48 fp=0xc0000928c0 sp=0xc000092890 pc=0x469dc8
+runtime.netpollinit()
+	runtime/netpoll_epoll.go:31 +0x14e fp=0xc000092930 sp=0xc0000928c0 pc=0x43428e
+runtime.netpollGenericInit()
+	runtime/netpoll.go:224 +0x35 fp=0xc000092948 sp=0xc000092930 pc=0x433b95
+internal/poll.runtime_pollServerInit()
+	runtime/netpoll.go:215 +0xf fp=0xc000092958 sp=0xc000092948 pc=0x468f0f
+sync.(*Once).doSlow(0x0?, 0xc0000929e0?)
+	sync/once.go:78 +0xab fp=0xc0000929b0 sp=0xc000092958 pc=0x47478b
+sync.(*Once).Do(...)
+	sync/once.go:69
+internal/poll.(*pollDesc).init(0xc00008a1a0, 0xc00008a180)
+	internal/poll/fd_poll_runtime.go:39 +0x3c fp=0xc0000929d0 sp=0xc0000929b0 pc=0x48a1dc
+internal/poll.(*FD).Init(0xc00008a180, {0x4d3b95?, 0x4d48d3?}, 0x40?)
+	internal/poll/fd_unix.go:66 +0x45 fp=0xc0000929f0 sp=0xc0000929d0 pc=0x48a565
+os.newFile(0x3, {0x4d48d3, 0xb}, 0x1, 0x0)
+	os/file_unix.go:237 +0x165 fp=0xc000092a30 sp=0xc0000929f0 pc=0x48c465
+os.openFileNolog({0x4d48d3, 0xb}, 0x0, 0x0)
+	os/file_unix.go:297 +0x17d fp=0xc000092a88 sp=0xc000092a30 pc=0x48c69d
+os.OpenFile({0x4d48d3, 0xb}, 0x0, 0x0)
+	os/file.go:392 +0x3e fp=0xc000092ab8 sp=0xc000092a88 pc=0x48bebe
+os.Open(...)
+	os/file.go:370
+github.com/moby/sys/user.openUserFile({0x4d48d3, 0xb})
+	github.com/moby/sys/user@v0.4.1/user_utils.go:19 +0x26 fp=0xc000092b10 sp=0xc000092ab8 pc=0x4acfa6
+github.com/moby/sys/user.GetExecUserPath({0x7fffead5ee5a, 0x8}, 0xc000092c08, {0x4d48d3?, 0x0?}, {0x4d4667, 0xa})
+	github.com/moby/sys/user@v0.4.1/user.go:224 +0x72 fp=0xc000092bc0 sp=0xc000092b10 pc=0x4ac1d2
+main.SetupUser({0x7fffead5ee5a, 0x8})
+	github.com/tianon/gosu/setup-user.go:30 +0xfa fp=0xc000092c50 sp=0xc000092bc0 pc=0x4ae5fa
+main.main()
+	github.com/tianon/gosu/main.go:75 +0xaea fp=0xc000092f50 sp=0xc000092c50 pc=0x4ae20a
+runtime.main()
+	runtime/proc.go:283 +0x28b fp=0xc000092fe0 sp=0xc000092f50 pc=0x43ab2b
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc000092fe8 sp=0xc000092fe0 pc=0x4705e1
+
+goroutine 17 gp=0xc000102380 m=nil [force gc (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:435 +0xce fp=0xc0000547a8 sp=0xc000054788 pc=0x469eee
+runtime.goparkunlock(...)
+	runtime/proc.go:441
+runtime.forcegchelper()
+	runtime/proc.go:348 +0xb3 fp=0xc0000547e0 sp=0xc0000547a8 pc=0x43ae73
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc0000547e8 sp=0xc0000547e0 pc=0x4705e1
+created by runtime.init.7 in goroutine 1
+	runtime/proc.go:336 +0x1a
+
+goroutine 18 gp=0xc000102540 m=nil [GC sweep wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:435 +0xce fp=0xc000054f80 sp=0xc000054f60 pc=0x469eee
+runtime.goparkunlock(...)
+	runtime/proc.go:441
+runtime.bgsweep(0xc000118000)
+	runtime/mgcsweep.go:276 +0x94 fp=0xc000054fc8 sp=0xc000054f80 pc=0x4268f4
+runtime.gcenable.gowrap1()
+	runtime/mgc.go:204 +0x25 fp=0xc000054fe0 sp=0xc000054fc8 pc=0x41b025
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc000054fe8 sp=0xc000054fe0 pc=0x4705e1
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:204 +0x66
+
+goroutine 19 gp=0xc000102700 m=nil [GC scavenge wait]:
+runtime.gopark(0xc000118000?, 0x4fc7a8?, 0x1?, 0x0?, 0xc000102700?)
+	runtime/proc.go:435 +0xce fp=0xc000055778 sp=0xc000055758 pc=0x469eee
+runtime.goparkunlock(...)
+	runtime/proc.go:441
+runtime.(*scavengerState).park(0x5921c0)
+	runtime/mgcscavenge.go:425 +0x49 fp=0xc0000557a8 sp=0xc000055778 pc=0x4243a9
+runtime.bgscavenge(0xc000118000)
+	runtime/mgcscavenge.go:653 +0x3c fp=0xc0000557c8 sp=0xc0000557a8 pc=0x42491c
+runtime.gcenable.gowrap2()
+	runtime/mgc.go:205 +0x25 fp=0xc0000557e0 sp=0xc0000557c8 pc=0x41afc5
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc0000557e8 sp=0xc0000557e0 pc=0x4705e1
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:205 +0xa5
+
+goroutine 2 gp=0xc000003340 m=nil [finalizer wait]:
+runtime.gopark(0x5b27e0?, 0x490013?, 0x78?, 0x86?, 0x41339e?)
+	runtime/proc.go:435 +0xce fp=0xc000058630 sp=0xc000058610 pc=0x469eee
+runtime.runfinq()
+	runtime/mfinal.go:196 +0x107 fp=0xc0000587e0 sp=0xc000058630 pc=0x419fe7
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc0000587e8 sp=0xc0000587e0 pc=0x4705e1
+created by runtime.createfing in goroutine 1
+	runtime/mfinal.go:166 +0x3d

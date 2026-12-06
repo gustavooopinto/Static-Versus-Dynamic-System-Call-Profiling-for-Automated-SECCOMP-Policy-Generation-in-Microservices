@@ -1,0 +1,7 @@
+== 2026-12-05 13:15:38 | Etapa: dinamico | Imagens: mariadb-antigo | Treino: 60s | Log: resultados/execucao_20261205_131538_dinamico.log
+---- [dinâmico] mariadb-antigo (mariadb@sha256:a530aeeefd82f4fa5150f391b6c75462140904780338766f6b03acecb1cca3ce)
+Treino: 60 s, 132 execuções, 0 com erro
+Eventos distintos (sem runc PARENT): 129
+Syscalls válidas: 126 | Permitidas no perfil: 126 | Convertidas: ['pread', 'prlimit', 'pwrite'] | Internos ignorados: ['procexit', 'signaldeliver', 'switch']
+DESCONHECIDOS (verificar!): []
+== 2026-12-05 13:17:25 | Concluído. Log: resultados/execucao_20261205_131538_dinamico.log

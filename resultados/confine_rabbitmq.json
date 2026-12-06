@@ -1,0 +1,1 @@
+{ "rabbitmq": {"enable": "true", "image-name": "rabbitmq", "image-url": "rabbitmq:fixa"} }

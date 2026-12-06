@@ -1,0 +1,56 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: node<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 4
+Container: node extracted psList with 13 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 4
+Container: node extracted psList with 13 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 4
+Container: node extracted psList with 13 elements
+Container: node PS List: {'/usr/lib/x86_64-linux-gnu/libpthread.so.0', '[vdso]', '/usr/lib/x86_64-linux-gnu/libm.so.6', 'node', '/usr/lib/x86_64-linux-gnu/libgcc_s.so.1', '/usr/lib/x86_64-linux-gnu/libc.so.6', '/usr/local/bin/node', '/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2', '/usr/lib/x86_64-linux-gnu/libdl.so.2', '/usr/lib/x86_64-linux-gnu/libatomic.so.1.2.0', '/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33', '/usr/local/sbin/node', '/bin/sh'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: node Num of filtered syscalls (original): 143
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//node.seccomp.json
+************************************************************************************
+Finished validation. Container for image: node was hardened SUCCESSFULLY!
+************************************************************************************
+///////////////////////////////////////////////////////////////////////////////////////
+----->Finished extracting system calls for node, sleeping for 5 seconds<-----
+///////////////////////////////////////////////////////////////////////////////////////
+---------------------------------------------------------------------------------------
+

@@ -1,0 +1,1 @@
+{ "zookeeper": {"enable": "true", "image-name": "zookeeper", "image-url": "zookeeper:fixa"} }

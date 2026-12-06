@@ -1,0 +1,56 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: redis<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 16
+Container: redis extracted psList with 33 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 16
+Container: redis extracted psList with 33 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 16
+Container: redis extracted psList with 33 elements
+Container: redis PS List: {'/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33', '/usr/local/bin/docker-entrypoint.sh', '/usr/lib/x86_64-linux-gnu/libm.so.6', '/usr/local/sbin/test', '/usr/lib/x86_64-linux-gnu/libcap.so.2.75', '/usr/lib/x86_64-linux-gnu/libsystemd.so.0.40.0', 'ls', 'find', '/usr/bin/test', '/usr/local/lib/redis/modules/redisearch.so', '/bin/bash', '/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7', '/usr/lib/x86_64-linux-gnu/libc.so.6', '/usr/sbin/test', 'redis-server', '/usr/lib/x86_64-linux-gnu/libssl.so.3', '/usr/local/bin/redis-server', 'id', '/usr/lib/x86_64-linux-gnu/libcrypt.so.1.1.0', 'readlink', 'grep', '/usr/local/lib/redis/modules/redisbloom.so', '/usr/local/bin/test', '/usr/lib/x86_64-linux-gnu/libgcc_s.so.1', '/usr/local/lib/redis/modules/redistimeseries.so', '/usr/lib/x86_64-linux-gnu/libz.so.1.3.1', '/usr/bin/setpriv', '/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2', '/usr/local/lib/redis/modules/rejson.so', '[vdso]', 'test', '/usr/lib/x86_64-linux-gnu/libcrypto.so.3', 'basename'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: redis Num of filtered syscalls (original): 117
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//redis.seccomp.json
+************************************************************************************
+Finished validation. Container for image: redis was hardened SUCCESSFULLY!
+************************************************************************************
+///////////////////////////////////////////////////////////////////////////////////////
+----->Finished extracting system calls for redis, sleeping for 5 seconds<-----
+///////////////////////////////////////////////////////////////////////////////////////
+---------------------------------------------------------------------------------------
+

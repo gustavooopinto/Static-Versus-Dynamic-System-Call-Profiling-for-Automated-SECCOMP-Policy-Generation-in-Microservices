@@ -1,0 +1,19 @@
+CVE-2013-4205;unshare;Denial Of Service;True;1;tomcat
+CVE-2019-13272;ptrace;set();True;1;tomcat
+CVE-2013-0871;ptrace;Gain privileges;True;1;tomcat
+CVE-2010-0415;move_pages;Denial Of Service;True;1;tomcat
+CVE-2017-14140;move_pages;Obtain Information;True;1;tomcat
+CVE-2017-6001;perf_event_open;Gain privileges;True;1;tomcat
+CVE-2011-1182;rt_sigqueueinfo, rt_tgsigqueueinfo;set();False;1;tomcat
+CVE-2012-1097;ptrace;Denial Of Service;True;1;tomcat
+CVE-2009-1527;ptrace;Gain privileges;True;1;tomcat
+CVE-2014-9870;ptrace;Gain privileges;True;1;tomcat
+CVE-2010-3066;io_submit;Denial Of Service;False;1;tomcat
+CVE-2010-4072;shmctl;Obtain Information;False;1;tomcat
+CVE-2009-0859;shmctl;Denial Of Service;False;1;tomcat
+CVE-2016-7911;ioprio_get;Denial Of Service, Gain privileges;False;1;tomcat
+CVE-2017-11176;mq_notify;Denial Of Service;False;1;tomcat
+CVE-2010-3877;open_by_handle_at;Obtain Information;True;1;tomcat
+CVE-2014-9903;sched_getattr;Obtain Information;False;1;tomcat
+CVE-2013-1858;unshare;Gain privileges;True;1;tomcat
+CVE-2014-8133;set_thread_area;Bypass a restriction or similar;False;1;tomcat

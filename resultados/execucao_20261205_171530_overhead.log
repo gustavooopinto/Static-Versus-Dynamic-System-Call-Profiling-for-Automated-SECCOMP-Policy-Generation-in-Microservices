@@ -1,0 +1,22 @@
+== 2026-12-05 17:15:30 | Etapa: overhead | Imagens: nginx httpd redis postgres mysql mariadb memcached mongo caddy traefik registry influxdb tomcat zookeeper cassandra rabbitmq wordpress node python | Treino: 60s | Log: resultados/execucao_20261205_171530_overhead.log
+# =====================================================================
+#  Pipeline: perfis Seccomp estáticos (Confine) vs dinâmicos (Sysdig)
+#
+#  Uso:  scripts/executar.sh <etapa> [imagens...]
+#
+#  Etapas:
+#    fixar      Regista o digest (versão exata) de cada imagem em scripts/digests.lock
+#    estatico   Gera os perfis estáticos com o Confine (+ correção do runc)
+#    dinamico   Captura com o Sysdig (treino de DURACAO_TREINO s) e gera os perfis dinâmicos
+#    reextrair  Volta a extrair as syscalls de capturas já feitas (sem recapturar)
+#    validacao  Corre cada imagem com cada perfil e aplica a carga de TESTE
+#    arranque   Só testa o arranque com cada perfil (mais rápido que a validação)
+#    cargas     Testa as cargas de TREINO e TESTE num container SEM Seccomp (configuração)
+#    analise    Conta as syscalls bloqueadas, compara os perfis e resume a validação
+#    tudo       estatico + dinamico + validacao + analise
+#
+#  Sem imagens, usa todas as definidas em IMAGENS. Exemplos:
+#    scripts/executar.sh fixar
+#    scripts/executar.sh tudo
+#    scripts/executar.sh validacao redis
+# =====================================================================

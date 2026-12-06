@@ -1,0 +1,3 @@
+*.scap
+__pycache__/
+*.pyc

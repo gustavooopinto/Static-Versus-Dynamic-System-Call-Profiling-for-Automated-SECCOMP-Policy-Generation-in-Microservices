@@ -1,0 +1,75 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: python<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 1
+Container: python extracted psList with 32 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 1
+Container: python extracted psList with 32 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 1
+Container: python extracted psList with 32 elements
+Container: python PS List: {'/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2', '/usr/local/lib/python3.15/lib-dynload/_zstd.cpython-315-x86_64-linux-gnu.so', '/usr/lib/x86_64-linux-gnu/libcrypto.so.3', '/usr/local/lib/python3.15/lib-dynload/select.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/_socket.cpython-315-x86_64-linux-gnu.so', '/usr/lib/x86_64-linux-gnu/libssl.so.3', '/usr/local/lib/python3.15/lib-dynload/_lzma.cpython-315-x86_64-linux-gnu.so', '/usr/lib/x86_64-linux-gnu/libsqlite3.so.0.8.6', '/usr/local/lib/python3.15/lib-dynload/_sqlite3.cpython-315-x86_64-linux-gnu.so', '/usr/lib/x86_64-linux-gnu/libm.so.6', '/usr/local/lib/python3.15/lib-dynload/_hashlib.cpython-315-x86_64-linux-gnu.so', 'python', '/usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4', '/usr/local/lib/python3.15/lib-dynload/_bz2.cpython-315-x86_64-linux-gnu.so', '/usr/local/bin/python3.15', '/usr/local/lib/python3.15/lib-dynload/_random.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/_json.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/zlib.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/unicodedata.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/_bisect.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/math.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/binascii.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/_math_integer.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/_blake2.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/python3.15/lib-dynload/_struct.cpython-315-x86_64-linux-gnu.so', '/usr/local/lib/libpython3.15.so.1.0', '/usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1', '/usr/lib/x86_64-linux-gnu/libc.so.6', '/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7', '[vdso]', '/usr/local/lib/python3.15/lib-dynload/_ssl.cpython-315-x86_64-linux-gnu.so', '/usr/lib/x86_64-linux-gnu/libz.so.1.3.1'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: python Num of filtered syscalls (original): 113
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//python.seccomp.json
+Error running docker: docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: unable to setup user: reopen fsmount:fscontext:proc/self/setgroups: check safety of /proc/thread-self/fd/3 magiclink: get root mount id: statx(STATX_MNT_ID_...) fsmount:fscontext:proc/: could not get mount id: operation not permitted
+
+Run 'docker run --help' for more information
+
+Tried hardening container: python returned: -9:The hardened container does not run at all. The generated SECCOMP profile has a problem
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 1
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: python Num of filtered syscalls (original): 113
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//python.seccomp.json
+Error running docker: docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: unable to setup user: reopen fsmount:fscontext:proc/self/setgroups: check safety of /proc/thread-self/fd/3 magiclink: get root mount id: statx(STATX_MNT_ID_...) fsmount:fscontext:proc/: could not get mount id: operation not permitted
+
+Run 'docker run --help' for more information
+
+Tried hardening container: python returned: -9:The hardened container does not run at all. The generated SECCOMP profile has a problem

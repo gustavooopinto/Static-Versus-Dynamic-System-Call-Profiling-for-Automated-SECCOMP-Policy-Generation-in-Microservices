@@ -1,0 +1,21 @@
+== 2026-12-05 12:15:50 | Etapa: validacao | Imagens: postgres mysql mariadb influxdb caddy traefik registry cassandra node | Treino: 60s | Log: resultados/execucao_20261205_121550_validacao.log
+---- Validação com a carga de teste
+  postgres   estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  postgres   dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  mysql      estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  mysql      dinamico  arranque=running  teste=0   final=running  eperm=1   -> OK
+  mariadb    estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  mariadb    dinamico  arranque=running  teste=1   final=running  eperm=0   -> FALHA
+  influxdb   estatico  arranque=exited   teste=-   final=-        eperm=1   -> FALHA
+  influxdb   dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  caddy      estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  caddy      dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  traefik    estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  traefik    dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  registry   estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  registry   dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  cassandra  estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  cassandra  dinamico  arranque=running  teste=2   final=running  eperm=4   -> FALHA
+  node       estatico  arranque=running  teste=0   final=running  eperm=0   -> OK
+  node       dinamico  arranque=running  teste=1   final=running  eperm=2   -> FALHA
+== 2026-12-05 12:26:33 | Concluído. Log: resultados/execucao_20261205_121550_validacao.log

@@ -1,0 +1,1 @@
+{ "nginx": {"enable": "true", "image-name": "nginx", "image-url": "nginx:fixa"} }

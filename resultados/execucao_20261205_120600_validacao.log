@@ -1,0 +1,5 @@
+== 2026-12-05 12:06:00 | Etapa: validacao | Imagens: caddy | Treino: 60s | Log: resultados/execucao_20261205_120600_validacao.log
+---- Validação com a carga de teste
+  caddy      estatico  arranque=exited   teste=-   final=-        eperm=0   -> FALHA
+  caddy      dinamico  arranque=running  teste=0   final=running  eperm=0   -> OK
+== 2026-12-05 12:06:41 | Concluído. Log: resultados/execucao_20261205_120600_validacao.log

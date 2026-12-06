@@ -1,0 +1,5 @@
+== 2026-12-05 13:17:25 | Etapa: validacao | Imagens: mariadb-antigo | Treino: 60s | Log: resultados/execucao_20261205_131725_validacao.log
+---- Validação com a carga de teste
+  mariadb-antigo estatico  arranque=exited   teste=-   final=-        eperm=1   -> FALHA
+  mariadb-antigo dinamico  arranque=running  teste=1   final=running  eperm=0   -> FALHA
+== 2026-12-05 13:18:33 | Concluído. Log: resultados/execucao_20261205_131725_validacao.log

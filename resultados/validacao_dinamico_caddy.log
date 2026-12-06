@@ -1,0 +1,14 @@
+{"level":"info","ts":1796487266.1906567,"msg":"maxprocs: Leaving GOMAXPROCS=16: CPU quota undefined"}
+{"level":"info","ts":1796487266.1907039,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":7323428044,"previous":9223372036854775807}
+{"level":"info","ts":1796487266.190708,"msg":"using config from file","file":"/etc/caddy/Caddyfile"}
+{"level":"info","ts":1796487266.1907096,"msg":"adapted config to JSON","adapter":"caddyfile"}
+{"level":"info","ts":1796487266.2438147,"logger":"admin","msg":"admin endpoint started","address":"localhost:2019","enforce_origin":false,"origins":["//localhost:2019","//[::1]:2019","//127.0.0.1:2019"]}
+{"level":"warn","ts":1796487266.2444372,"logger":"http.auto_https","msg":"server is listening only on the HTTP port, so no automatic HTTPS will be applied to this server","server_name":"srv0","http_port":80}
+{"level":"info","ts":1796487266.2447305,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x3b0a92754480"}
+{"level":"warn","ts":1796487266.2649186,"logger":"http","msg":"HTTP/2 skipped because it requires TLS","network":"tcp","addr":":80"}
+{"level":"warn","ts":1796487266.2649488,"logger":"http","msg":"HTTP/3 skipped because it requires TLS","network":"tcp","addr":":80"}
+{"level":"info","ts":1796487266.2649524,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1","h2","h3"]}
+{"level":"info","ts":1796487266.2658072,"msg":"autosaved config (load with --resume flag)","file":"/config/caddy/autosave.json"}
+{"level":"info","ts":1796487266.265833,"msg":"serving initial configuration"}
+{"level":"info","ts":1796487266.2750425,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/data/caddy"}
+{"level":"info","ts":1796487266.2845776,"logger":"tls","msg":"finished cleaning storage units"}

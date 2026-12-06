@@ -1,0 +1,361 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: postgres<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 28
+Container: postgres extracted psList with 62 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 28
+Container: postgres extracted psList with 62 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 28
+Container: postgres extracted psList with 62 elements
+Container: postgres PS List: {'/usr/lib/postgresql/19/bin/psql', '/usr/lib/x86_64-linux-gnu/libresolv.so.2', '/usr/lib/x86_64-linux-gnu/libkrb5.so.3.3', '/usr/lib/x86_64-linux-gnu/libcap-ng.so.0.0.0', 'id', '/usr/lib/x86_64-linux-gnu/liblz4.so.1.10.0', '/usr/lib/x86_64-linux-gnu/libaudit.so.1.0.0', '/usr/lib/x86_64-linux-gnu/libcom_err.so.2.1', '/usr/lib/x86_64-linux-gnu/libsystemd.so.0.40.0', '/usr/lib/x86_64-linux-gnu/libicui18n.so.76.1', '/usr/bin/env', '/usr/lib/x86_64-linux-gnu/libkrb5support.so.0.1', '/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2', '/usr/bin/perl', '/usr/lib/x86_64-linux-gnu/libcap.so.2.75', '/usr/lib/x86_64-linux-gnu/libkeyutils.so.1.10', 'getent', '/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33', 'find', '/usr/local/bin/bash', '/usr/lib/x86_64-linux-gnu/libpam.so.0.85.1', '/usr/lib/x86_64-linux-gnu/libgcc_s.so.1', 'mountpoint', 'cat', '/usr/lib/x86_64-linux-gnu/libcrypto.so.3', '/usr/lib/x86_64-linux-gnu/libldap.so.2.0.200', '/usr/lib/x86_64-linux-gnu/liburing.so.2.9', '/usr/lib/x86_64-linux-gnu/libxxhash.so.0.8.3', '/usr/lib/postgresql/19/bin/postgres', '/usr/lib/x86_64-linux-gnu/libc.so.6', '/usr/lib/x86_64-linux-gnu/libsasl2.so.2.0.25', '/usr/bin/bash', '/bin/sh', '/usr/lib/x86_64-linux-gnu/libz.so.1.3.1', 'chown', 'pg_ctl', 'sh', '/usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14', '/usr/lib/x86_64-linux-gnu/libk5crypto.so.3.1', '/usr/lib/x86_64-linux-gnu/libicuuc.so.76.1', 'bash', '/usr/local/bin/docker-entrypoint.sh', '/usr/local/bin/gosu', '/usr/lib/x86_64-linux-gnu/liblzma.so.5.8.1', 'initdb', '/usr/lib/x86_64-linux-gnu/libm.so.6', '/usr/local/sbin/bash', '/usr/sbin/bash', 'awk', 'chmod', 'gosu', '/usr/lib/x86_64-linux-gnu/libnuma.so.1.0.0', 'locale', '/usr/lib/x86_64-linux-gnu/liblber.so.2.0.200', '/usr/lib/x86_64-linux-gnu/libssl.so.3', 'ls', '/usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2.2', '/usr/lib/x86_64-linux-gnu/libicudata.so.76.1', '/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7', '[vdso]', 'postgres', 'mkdir'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: postgres Num of filtered syscalls (original): 101
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//postgres.seccomp.json
+Container for image: postgres was hardened with problems: len(original): 3257 len(seccomp): 4495 original: The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.utf8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are enabled.
+
+fixing permissions on existing directory /var/lib/postgresql/19/docker ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Etc/UTC
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+
+Success. You can now start the database server using:
+
+    pg_ctl -D /var/lib/postgresql/19/docker -l logfile start
+
+waiting for server to start....2026-12-05 14:26:39.181 UTC [53] LOG:  starting PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-05 14:26:39.189 UTC [53] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-05 14:26:39.212 UTC [58] LOG:  database system was shut down at 2026-12-05 14:26:38 UTC
+2026-12-05 14:26:39.221 UTC [53] LOG:  database system is ready to accept connections
+ done
+server started
+
+/usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+
+waiting for server to shut down....2026-12-05 14:26:39.280 UTC [53] LOG:  received fast shutdown request
+2026-12-05 14:26:39.288 UTC [53] LOG:  aborting any active transactions
+2026-12-05 14:26:39.289 UTC [53] LOG:  background worker "logical replication launcher" (PID 61) exited with exit code 1
+2026-12-05 14:26:39.289 UTC [56] LOG:  shutting down
+2026-12-05 14:26:39.297 UTC [56] LOG:  checkpoint starting: shutdown fast
+2026-12-05 14:26:39.341 UTC [56] LOG:  checkpoint complete: shutdown fast: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.014 s, sync=0.007 s, total=0.052 s; sync files=2, longest=0.004 s, average=0.004 s; distance=0 kB, estimate=0 kB; lsn=0/0175F610, redo lsn=0/0175F610
+2026-12-05 14:26:39.359 UTC [53] LOG:  database system is shut down
+ done
+server stopped
+
+PostgreSQL init process complete; ready for start up.
+
+2026-12-05 14:26:39.411 UTC [1] LOG:  starting PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-05 14:26:39.415 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-05 14:26:39.425 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-12-05 14:26:39.440 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-05 14:26:39.456 UTC [71] LOG:  database system was shut down at 2026-12-05 14:26:39 UTC
+2026-12-05 14:26:39.466 UTC [1] LOG:  database system is ready to accept connections
+ seccomp: runtime: eventfd failed with 18446744073709551615
+fatal error: runtime: eventfd failed
+
+goroutine 1 gp=0xc000002380 m=0 mp=0x592fa0 [running, locked to thread]:
+runtime.throw({0x4d72b4?, 0xc000002380?})
+	runtime/panic.go:1101 +0x48 fp=0xc00018c8c0 sp=0xc00018c890 pc=0x469dc8
+runtime.netpollinit()
+	runtime/netpoll_epoll.go:31 +0x14e fp=0xc00018c930 sp=0xc00018c8c0 pc=0x43428e
+runtime.netpollGenericInit()
+	runtime/netpoll.go:224 +0x35 fp=0xc00018c948 sp=0xc00018c930 pc=0x433b95
+internal/poll.runtime_pollServerInit()
+	runtime/netpoll.go:215 +0xf fp=0xc00018c958 sp=0xc00018c948 pc=0x468f0f
+sync.(*Once).doSlow(0x0?, 0xc00018c9e0?)
+	sync/once.go:78 +0xab fp=0xc00018c9b0 sp=0xc00018c958 pc=0x47478b
+sync.(*Once).Do(...)
+	sync/once.go:69
+internal/poll.(*pollDesc).init(0xc000100080, 0xc000100060)
+	internal/poll/fd_poll_runtime.go:39 +0x3c fp=0xc00018c9d0 sp=0xc00018c9b0 pc=0x48a1dc
+internal/poll.(*FD).Init(0xc000100060, {0x4d3b95?, 0x4d48d3?}, 0x40?)
+	internal/poll/fd_unix.go:66 +0x45 fp=0xc00018c9f0 sp=0xc00018c9d0 pc=0x48a565
+os.newFile(0x3, {0x4d48d3, 0xb}, 0x1, 0x0)
+	os/file_unix.go:237 +0x165 fp=0xc00018ca30 sp=0xc00018c9f0 pc=0x48c465
+os.openFileNolog({0x4d48d3, 0xb}, 0x0, 0x0)
+	os/file_unix.go:297 +0x17d fp=0xc00018ca88 sp=0xc00018ca30 pc=0x48c69d
+os.OpenFile({0x4d48d3, 0xb}, 0x0, 0x0)
+	os/file.go:392 +0x3e fp=0xc00018cab8 sp=0xc00018ca88 pc=0x48bebe
+os.Open(...)
+	os/file.go:370
+github.com/moby/sys/user.openUserFile({0x4d48d3, 0xb})
+	github.com/moby/sys/user@v0.4.1/user_utils.go:19 +0x26 fp=0xc00018cb10 sp=0xc00018cab8 pc=0x4acfa6
+github.com/moby/sys/user.GetExecUserPath({0x7ffc2ceebe4f, 0x8}, 0xc00018cc08, {0x4d48d3?, 0x0?}, {0x4d4667, 0xa})
+	github.com/moby/sys/user@v0.4.1/user.go:224 +0x72 fp=0xc00018cbc0 sp=0xc00018cb10 pc=0x4ac1d2
+main.SetupUser({0x7ffc2ceebe4f, 0x8})
+	github.com/tianon/gosu/setup-user.go:30 +0xfa fp=0xc00018cc50 sp=0xc00018cbc0 pc=0x4ae5fa
+main.main()
+	github.com/tianon/gosu/main.go:75 +0xaea fp=0xc00018cf50 sp=0xc00018cc50 pc=0x4ae20a
+runtime.main()
+	runtime/proc.go:283 +0x28b fp=0xc00018cfe0 sp=0xc00018cf50 pc=0x43ab2b
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc00018cfe8 sp=0xc00018cfe0 pc=0x4705e1
+
+goroutine 2 gp=0xc0000028c0 m=nil [force gc (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:435 +0xce fp=0xc00005afa8 sp=0xc00005af88 pc=0x469eee
+runtime.goparkunlock(...)
+	runtime/proc.go:441
+runtime.forcegchelper()
+	runtime/proc.go:348 +0xb3 fp=0xc00005afe0 sp=0xc00005afa8 pc=0x43ae73
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc00005afe8 sp=0xc00005afe0 pc=0x4705e1
+created by runtime.init.7 in goroutine 1
+	runtime/proc.go:336 +0x1a
+
+goroutine 3 gp=0xc000003180 m=nil [GC sweep wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:435 +0xce fp=0xc00005b780 sp=0xc00005b760 pc=0x469eee
+runtime.goparkunlock(...)
+	runtime/proc.go:441
+runtime.bgsweep(0xc00007c000)
+	runtime/mgcsweep.go:276 +0x94 fp=0xc00005b7c8 sp=0xc00005b780 pc=0x4268f4
+runtime.gcenable.gowrap1()
+	runtime/mgc.go:204 +0x25 fp=0xc00005b7e0 sp=0xc00005b7c8 pc=0x41b025
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc00005b7e8 sp=0xc00005b7e0 pc=0x4705e1
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:204 +0x66
+
+goroutine 4 gp=0xc000003340 m=nil [GC scavenge wait]:
+runtime.gopark(0xc00007c000?, 0x4fc7a8?, 0x1?, 0x0?, 0xc000003340?)
+	runtime/proc.go:435 +0xce fp=0xc00005bf78 sp=0xc00005bf58 pc=0x469eee
+runtime.goparkunlock(...)
+	runtime/proc.go:441
+runtime.(*scavengerState).park(0x5921c0)
+	runtime/mgcscavenge.go:425 +0x49 fp=0xc00005bfa8 sp=0xc00005bf78 pc=0x4243a9
+runtime.bgscavenge(0xc00007c000)
+	runtime/mgcscavenge.go:653 +0x3c fp=0xc00005bfc8 sp=0xc00005bfa8 pc=0x42491c
+runtime.gcenable.gowrap2()
+	runtime/mgc.go:205 +0x25 fp=0xc00005bfe0 sp=0xc00005bfc8 pc=0x41afc5
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc00005bfe8 sp=0xc00005bfe0 pc=0x4705e1
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:205 +0xa5
+
+goroutine 17 gp=0xc0001a2000 m=nil [finalizer wait]:
+runtime.gopark(0x5b27e0?, 0x490013?, 0x78?, 0xa6?, 0x41339e?)
+	runtime/proc.go:435 +0xce fp=0xc00005a630 sp=0xc00005a610 pc=0x469eee
+runtime.runfinq()
+	runtime/mfinal.go:196 +0x107 fp=0xc00005a7e0 sp=0xc00005a630 pc=0x419fe7
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc00005a7e8 sp=0xc00005a7e0 pc=0x4705e1
+created by runtime.createfing in goroutine 1
+	runtime/mfinal.go:166 +0x3d
+
+Tried hardening container: postgres returned: -7:While the container has been hardened successfully, the log length doesn't match the original log length, which was run without any SECCOMP profile
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 1
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: postgres Num of filtered syscalls (original): 101
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//postgres.seccomp.json
+Container for image: postgres was hardened with problems: len(original): 3257 len(seccomp): 4494 original: The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.utf8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are enabled.
+
+fixing permissions on existing directory /var/lib/postgresql/19/docker ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Etc/UTC
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+
+Success. You can now start the database server using:
+
+    pg_ctl -D /var/lib/postgresql/19/docker -l logfile start
+
+waiting for server to start....2026-12-05 14:29:33.136 UTC [53] LOG:  starting PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-05 14:29:33.144 UTC [53] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-05 14:29:33.166 UTC [58] LOG:  database system was shut down at 2026-12-05 14:29:32 UTC
+2026-12-05 14:29:33.175 UTC [53] LOG:  database system is ready to accept connections
+ done
+server started
+
+/usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+
+waiting for server to shut down...2026-12-05 14:29:33.238 UTC [53] LOG:  received fast shutdown request
+.2026-12-05 14:29:33.245 UTC [53] LOG:  aborting any active transactions
+2026-12-05 14:29:33.246 UTC [53] LOG:  background worker "logical replication launcher" (PID 61) exited with exit code 1
+2026-12-05 14:29:33.247 UTC [56] LOG:  shutting down
+2026-12-05 14:29:33.254 UTC [56] LOG:  checkpoint starting: shutdown fast
+2026-12-05 14:29:33.298 UTC [56] LOG:  checkpoint complete: shutdown fast: wrote 0 buffers (0.0%), wrote 3 SLRU buffers; 0 WAL file(s) added, 0 removed, 0 recycled; write=0.014 s, sync=0.007 s, total=0.051 s; sync files=2, longest=0.004 s, average=0.004 s; distance=0 kB, estimate=0 kB; lsn=0/0175F610, redo lsn=0/0175F610
+2026-12-05 14:29:33.315 UTC [53] LOG:  database system is shut down
+ done
+server stopped
+
+PostgreSQL init process complete; ready for start up.
+
+2026-12-05 14:29:33.369 UTC [1] LOG:  starting PostgreSQL 19.0 (Debian 19.0-2.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-05 14:29:33.372 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-05 14:29:33.382 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-12-05 14:29:33.398 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-05 14:29:33.413 UTC [71] LOG:  database system was shut down at 2026-12-05 14:29:33 UTC
+2026-12-05 14:29:33.423 UTC [1] LOG:  database system is ready to accept connections
+ seccomp: runtime: eventfd failed with 18446744073709551615
+fatal error: runtime: eventfd failed
+
+goroutine 1 gp=0xc000002380 m=0 mp=0x592fa0 [running, locked to thread]:
+runtime.throw({0x4d72b4?, 0xc000002380?})
+	runtime/panic.go:1101 +0x48 fp=0xc0001108c0 sp=0xc000110890 pc=0x469dc8
+runtime.netpollinit()
+	runtime/netpoll_epoll.go:31 +0x14e fp=0xc000110930 sp=0xc0001108c0 pc=0x43428e
+runtime.netpollGenericInit()
+	runtime/netpoll.go:224 +0x35 fp=0xc000110948 sp=0xc000110930 pc=0x433b95
+internal/poll.runtime_pollServerInit()
+	runtime/netpoll.go:215 +0xf fp=0xc000110958 sp=0xc000110948 pc=0x468f0f
+sync.(*Once).doSlow(0x0?, 0xc0001109e0?)
+	sync/once.go:78 +0xab fp=0xc0001109b0 sp=0xc000110958 pc=0x47478b
+sync.(*Once).Do(...)
+	sync/once.go:69
+internal/poll.(*pollDesc).init(0xc000108200, 0xc0001081e0)
+	internal/poll/fd_poll_runtime.go:39 +0x3c fp=0xc0001109d0 sp=0xc0001109b0 pc=0x48a1dc
+internal/poll.(*FD).Init(0xc0001081e0, {0x4d3b95?, 0x4d48d3?}, 0x80?)
+	internal/poll/fd_unix.go:66 +0x45 fp=0xc0001109f0 sp=0xc0001109d0 pc=0x48a565
+os.newFile(0x3, {0x4d48d3, 0xb}, 0x1, 0x0)
+	os/file_unix.go:237 +0x165 fp=0xc000110a30 sp=0xc0001109f0 pc=0x48c465
+os.openFileNolog({0x4d48d3, 0xb}, 0x0, 0x0)
+	os/file_unix.go:297 +0x17d fp=0xc000110a88 sp=0xc000110a30 pc=0x48c69d
+os.OpenFile({0x4d48d3, 0xb}, 0x0, 0x0)
+	os/file.go:392 +0x3e fp=0xc000110ab8 sp=0xc000110a88 pc=0x48bebe
+os.Open(...)
+	os/file.go:370
+github.com/moby/sys/user.openUserFile({0x4d48d3, 0xb})
+	github.com/moby/sys/user@v0.4.1/user_utils.go:19 +0x26 fp=0xc000110b10 sp=0xc000110ab8 pc=0x4acfa6
+github.com/moby/sys/user.GetExecUserPath({0x7ffcaab16e4f, 0x8}, 0xc000110c08, {0x4d48d3?, 0x0?}, {0x4d4667, 0xa})
+	github.com/moby/sys/user@v0.4.1/user.go:224 +0x72 fp=0xc000110bc0 sp=0xc000110b10 pc=0x4ac1d2
+main.SetupUser({0x7ffcaab16e4f, 0x8})
+	github.com/tianon/gosu/setup-user.go:30 +0xfa fp=0xc000110c50 sp=0xc000110bc0 pc=0x4ae5fa
+main.main()
+	github.com/tianon/gosu/main.go:75 +0xaea fp=0xc000110f50 sp=0xc000110c50 pc=0x4ae20a
+runtime.main()
+	runtime/proc.go:283 +0x28b fp=0xc000110fe0 sp=0xc000110f50 pc=0x43ab2b
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc000110fe8 sp=0xc000110fe0 pc=0x4705e1
+
+goroutine 2 gp=0xc0000028c0 m=nil [force gc (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:435 +0xce fp=0xc00005afa8 sp=0xc00005af88 pc=0x469eee
+runtime.goparkunlock(...)
+	runtime/proc.go:441
+runtime.forcegchelper()
+	runtime/proc.go:348 +0xb3 fp=0xc00005afe0 sp=0xc00005afa8 pc=0x43ae73
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc00005afe8 sp=0xc00005afe0 pc=0x4705e1
+created by runtime.init.7 in goroutine 1
+	runtime/proc.go:336 +0x1a
+
+goroutine 3 gp=0xc000003180 m=nil [GC sweep wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:435 +0xce fp=0xc00005b780 sp=0xc00005b760 pc=0x469eee
+runtime.goparkunlock(...)
+	runtime/proc.go:441
+runtime.bgsweep(0xc00007c000)
+	runtime/mgcsweep.go:276 +0x94 fp=0xc00005b7c8 sp=0xc00005b780 pc=0x4268f4
+runtime.gcenable.gowrap1()
+	runtime/mgc.go:204 +0x25 fp=0xc00005b7e0 sp=0xc00005b7c8 pc=0x41b025
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc00005b7e8 sp=0xc00005b7e0 pc=0x4705e1
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:204 +0x66
+
+goroutine 4 gp=0xc000003340 m=nil [GC scavenge wait]:
+runtime.gopark(0xc00007c000?, 0x4fc7a8?, 0x1?, 0x0?, 0xc000003340?)
+	runtime/proc.go:435 +0xce fp=0xc00005bf78 sp=0xc00005bf58 pc=0x469eee
+runtime.goparkunlock(...)
+	runtime/proc.go:441
+runtime.(*scavengerState).park(0x5921c0)
+	runtime/mgcscavenge.go:425 +0x49 fp=0xc00005bfa8 sp=0xc00005bf78 pc=0x4243a9
+runtime.bgscavenge(0xc00007c000)
+	runtime/mgcscavenge.go:653 +0x3c fp=0xc00005bfc8 sp=0xc00005bfa8 pc=0x42491c
+runtime.gcenable.gowrap2()
+	runtime/mgc.go:205 +0x25 fp=0xc00005bfe0 sp=0xc00005bfc8 pc=0x41afc5
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc00005bfe8 sp=0xc00005bfe0 pc=0x4705e1
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:205 +0xa5
+
+goroutine 5 gp=0xc000003500 m=nil [finalizer wait]:
+runtime.gopark(0x5b27e0?, 0x490013?, 0x78?, 0xa6?, 0x41339e?)
+	runtime/proc.go:435 +0xce fp=0xc00005a630 sp=0xc00005a610 pc=0x469eee
+runtime.runfinq()
+	runtime/mfinal.go:196 +0x107 fp=0xc00005a7e0 sp=0xc00005a630 pc=0x419fe7
+runtime.goexit({})
+	runtime/asm_amd64.s:1700 +0x1 fp=0xc00005a7e8 sp=0xc00005a7e0 pc=0x4705e1
+created by runtime.createfing in goroutine 1
+	runtime/mfinal.go:166 +0x3d
+
+Tried hardening container: postgres returned: -7:While the container has been hardened successfully, the log length doesn't match the original log length, which was run without any SECCOMP profile

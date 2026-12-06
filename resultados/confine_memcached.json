@@ -1,0 +1,1 @@
+{ "memcached": {"enable": "true", "image-name": "memcached", "image-url": "memcached:fixa"} }

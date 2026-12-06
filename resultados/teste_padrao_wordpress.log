@@ -1,0 +1,153 @@
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+
+
+Server Software:        Apache/2.4.71
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /naoexiste
+Document Length:        0 bytes
+
+Concurrency Level:      50
+Time taken for tests:   0.086 seconds
+Complete requests:      500
+Failed requests:        0
+Non-2xx responses:      500
+Total transferred:      124500 bytes
+HTML transferred:       0 bytes
+Requests per second:    5825.20 [#/sec] (mean)
+Time per request:       8.583 [ms] (mean)
+Time per request:       0.172 [ms] (mean, across all concurrent requests)
+Transfer rate:          1416.48 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.3      0       1
+Processing:     1    5   1.3      5      27
+Waiting:        1    5   1.3      5      26
+Total:          2    6   1.3      6      27
+
+Percentage of the requests served within a certain time (ms)
+  50%      6
+  66%      6
+  75%      6
+  80%      6
+  90%      7
+  95%      7
+  98%      8
+  99%      9
+ 100%     27 (longest request)
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+
+
+Server Software:        Apache/2.4.71
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /wp-login.php
+Document Length:        0 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.055 seconds
+Complete requests:      500
+Failed requests:        0
+Non-2xx responses:      500
+Total transferred:      115000 bytes
+HTML transferred:       0 bytes
+Requests per second:    9160.03 [#/sec] (mean)
+Time per request:       1.092 [ms] (mean)
+Time per request:       0.109 [ms] (mean, across all concurrent requests)
+Transfer rate:          2057.43 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.2      1       4
+Waiting:        0    1   0.2      1       4
+Total:          1    1   0.2      1       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      1
+  80%      1
+  90%      1
+  95%      1
+  98%      1
+  99%      2
+ 100%      4 (longest request)
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Completed 600 requests
+Completed 700 requests
+Completed 800 requests
+Completed 900 requests
+Completed 1000 requests
+Finished 1000 requests
+
+
+Server Software:        Apache/2.4.71
+Server Hostname:        127.0.0.1
+Server Port:            80
+
+Document Path:          /wp-login.php
+Document Length:        0 bytes
+
+Concurrency Level:      50
+Time taken for tests:   5.201 seconds
+Complete requests:      1000
+Failed requests:        0
+Non-2xx responses:      994
+Keep-Alive requests:    989
+Total transferred:      283107 bytes
+HTML transferred:       0 bytes
+Requests per second:    192.28 [#/sec] (mean)
+Time per request:       260.037 [ms] (mean)
+Time per request:       5.201 [ms] (mean, across all concurrent requests)
+Transfer rate:          53.16 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.2      0       1
+Processing:     0  175 842.5      0    5198
+Waiting:        0  145 754.3      0    5198
+Total:          0  175 842.6      0    5199
+
+Percentage of the requests served within a certain time (ms)
+  50%      0
+  66%      0
+  75%      0
+  80%      0
+  90%      1
+  95%     39
+  98%   4185
+  99%   5005
+ 100%   5199 (longest request)

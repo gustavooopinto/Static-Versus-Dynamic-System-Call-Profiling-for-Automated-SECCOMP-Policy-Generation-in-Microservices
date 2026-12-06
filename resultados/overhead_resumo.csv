@@ -1,0 +1,17 @@
+imagem,metrica,condicao,n_reps,mediana,q1,q3,cv,variacao_vs_sem
+nginx,http_rps,sem,10,17960.3,17855.2,18070.6,0.0083,
+nginx,http_rps,padrao,10,17880.2,17841.2,17939.9,0.0046,-0.0041
+nginx,http_rps,estatico,10,17899.4,17828.8,18016.4,0.0119,-0.0016
+nginx,http_rps,dinamico,10,17976.9,17879.8,18088.3,0.0089,-0.0032
+redis,GET_rps,sem,10,151977.1,149788.3,155284.0,0.0292,
+redis,GET_rps,padrao,10,150320.5,149088.4,151086.1,0.0181,-0.0133
+redis,GET_rps,estatico,10,153257.1,150491.4,154560.6,0.0285,-0.0042
+redis,GET_rps,dinamico,10,154024.1,152555.3,155917.2,0.0626,-0.0007
+redis,SET_rps,sem,10,157480.7,155976.0,159432.2,0.0222,
+redis,SET_rps,padrao,10,154862.6,150772.8,159267.5,0.0585,-0.0280
+redis,SET_rps,estatico,10,156628.7,154978.8,160811.0,0.0242,0.0004
+redis,SET_rps,dinamico,10,156924.3,155523.5,157884.5,0.0309,-0.0059
+tomcat,http_rps,sem,10,21003.8,20580.0,21208.8,0.0182,
+tomcat,http_rps,padrao,10,20899.7,20307.2,21108.5,0.0238,-0.0031
+tomcat,http_rps,estatico,10,21030.3,20863.5,21204.1,0.0127,0.0146
+tomcat,http_rps,dinamico,10,20774.8,20477.2,20980.0,0.0178,-0.0065

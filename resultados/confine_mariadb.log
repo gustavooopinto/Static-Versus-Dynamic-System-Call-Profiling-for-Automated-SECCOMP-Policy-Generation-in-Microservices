@@ -1,0 +1,56 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: mariadb<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 22
+Container: mariadb extracted psList with 38 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 22
+Container: mariadb extracted psList with 38 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 22
+Container: mariadb extracted psList with 38 elements
+Container: mariadb PS List: {'mkdir', 'gosu', '/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7', 'dirname', '/usr/lib/mysql/plugin/wsrep_info.so', 'date', 'cat', '/usr/lib/x86_64-linux-gnu/libcrypto.so.3', 'find', 'mariadbd', '/usr/local/bin/docker-entrypoint.sh', '/usr/lib/x86_64-linux-gnu/libm.so.6', '/usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.14.0', '/usr/lib/x86_64-linux-gnu/libssl.so.3', '/usr/local/bin/gosu', '/usr/lib/x86_64-linux-gnu/libc.so.6', '/usr/lib/x86_64-linux-gnu/liburing.so.2.14', '/bin/sh', '/usr/lib/x86_64-linux-gnu/libz.so.1.3.1', 'pwgen', '/usr/lib/x86_64-linux-gnu/libcrypt.so.1.1.0', '/bin/bash', 'id', '/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35', '/usr/lib/x86_64-linux-gnu/libgcc_s.so.1', 'ls', 'mariadb-tzinfo-to-sql', 'sed', '/usr/bin/my_print_defaults', 'awk', 'uname', '/usr/sbin/mariadbd', '[vdso]', '/usr/lib/x86_64-linux-gnu/libaio.so.1t64.0.2', 'mariadb', '/usr/lib/x86_64-linux-gnu/libsystemd.so.0.42.0', '/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2', 'sleep'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: mariadb Num of filtered syscalls (original): 102
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//mariadb.seccomp.json
+************************************************************************************
+Finished validation. Container for image: mariadb was hardened SUCCESSFULLY!
+************************************************************************************
+///////////////////////////////////////////////////////////////////////////////////////
+----->Finished extracting system calls for mariadb, sleeping for 5 seconds<-----
+///////////////////////////////////////////////////////////////////////////////////////
+---------------------------------------------------------------------------------------
+

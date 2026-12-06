@@ -1,0 +1,5 @@
+== 2026-12-05 13:08:54 | Etapa: fixar | Imagens: mariadb:10.5 | Treino: 60s | Log: resultados/execucao_20261205_130854_fixar.log
+  mariadb:10.5: mariadb@sha256:a530aeeefd82f4fa5150f391b6c75462140904780338766f6b03acecb1cca3ce
+  httpd: já fixada (httpd@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959)
+  pivotalrabbitmq/perf-test: já fixada (pivotalrabbitmq/perf-test@sha256:2d371331163b50dbc23372b90c4065a13e0d255d30771b94a2aa5a4efb74c598)
+== 2026-12-05 13:08:55 | Concluído. Log: resultados/execucao_20261205_130854_fixar.log

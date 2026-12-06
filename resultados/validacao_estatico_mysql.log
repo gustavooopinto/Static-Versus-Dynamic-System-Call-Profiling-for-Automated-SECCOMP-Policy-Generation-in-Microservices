@@ -1,0 +1,52 @@
+2026-12-05 16:09:59+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 26.10.0.1-1.el9 started.
+2026-12-05 16:09:59+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+2026-12-05 16:09:59+00:00 [Note] [Entrypoint]: Entrypoint script for MySQL Server 26.10.0.1-1.el9 started.
+2026-12-05 16:09:59+00:00 [Note] [Entrypoint]: Initializing database files
+2026-12-05T16:09:59.505556Z 0 [System] [MY-015017] [Server] MySQL Server Initialization - start.
+2026-12-05T16:09:59.506471Z 0 [System] [MY-013169] [Server] /usr/sbin/mysqld (mysqld 26.10.0) initializing of server in progress as process 82
+2026-12-05T16:09:59.506473Z 0 [System] [MY-015150] [Server] Server version with update: '26.10.0.1'
+2026-12-05T16:09:59.519905Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-05T16:10:00.217132Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-12-05T16:10:03.563848Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+2026-12-05T16:10:07.120860Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.
+2026-12-05 16:10:07+00:00 [Note] [Entrypoint]: Database files initialized
+2026-12-05 16:10:07+00:00 [Note] [Entrypoint]: Starting temporary server
+2026-12-05T16:10:07.167843Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-12-05T16:10:07.388347Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 26.10.0) starting as process 123
+2026-12-05T16:10:07.388353Z 0 [System] [MY-015150] [Server] Server version with update: '26.10.0.1'
+2026-12-05T16:10:07.388361Z 0 [System] [MY-015603] [Server] MySQL Server has access to 16 logical CPUs.
+2026-12-05T16:10:07.388371Z 0 [System] [MY-015603] [Server] MySQL Server has access to 8137142272 bytes of physical memory.
+2026-12-05T16:10:07.409233Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-05T16:10:08.027813Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-12-05T16:10:08.392298Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-12-05T16:10:08.392338Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-12-05T16:10:08.392344Z 0 [Warning] [MY-015696] [Server] TLS channel 'mysql_main' is not configured to require post-quantum key exchange algorithms; future TLS sessions may use a non-post-quantum key exchange algorithm because force_pqc is disabled
+2026-12-05T16:10:08.409692Z 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+2026-12-05T16:10:08.429064Z 0 [Warning] [MY-015696] [Server] Plugin mysqlx reported: 'TLS channel 'mysqlx' is not configured to require post-quantum key exchange algorithms; future TLS sessions may use a non-post-quantum key exchange algorithm because force_pqc is disabled'
+2026-12-05T16:10:08.429277Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Socket: /var/run/mysqld/mysqlx.sock
+2026-12-05T16:10:08.429341Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '26.10.0'  socket: '/var/run/mysqld/mysqld.sock'  port: 0  MySQL Community Server - GPL.
+2026-12-05 16:10:08+00:00 [Note] [Entrypoint]: Temporary server started.
+'/var/lib/mysql/mysql.sock' -> '/var/run/mysqld/mysqld.sock'
+
+2026-12-05 16:10:10+00:00 [Note] [Entrypoint]: Stopping temporary server
+2026-12-05T16:10:10.029589Z 11 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 26.10.0).
+2026-12-05T16:10:10.861043Z 0 [System] [MY-010910] [Server] /usr/sbin/mysqld: Shutdown complete (mysqld 26.10.0)  MySQL Community Server - GPL.
+2026-12-05T16:10:10.861083Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2026-12-05 16:10:11+00:00 [Note] [Entrypoint]: Temporary server stopped
+
+2026-12-05 16:10:11+00:00 [Note] [Entrypoint]: MySQL init process done. Ready for start up.
+
+2026-12-05T16:10:11.048887Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-12-05T16:10:11.254765Z 0 [System] [MY-010116] [Server] /usr/sbin/mysqld (mysqld 26.10.0) starting as process 1
+2026-12-05T16:10:11.254771Z 0 [System] [MY-015150] [Server] Server version with update: '26.10.0.1'
+2026-12-05T16:10:11.254795Z 0 [System] [MY-015603] [Server] MySQL Server has access to 16 logical CPUs.
+2026-12-05T16:10:11.254809Z 0 [System] [MY-015603] [Server] MySQL Server has access to 8137142272 bytes of physical memory.
+2026-12-05T16:10:11.260569Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-12-05T16:10:11.906760Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-12-05T16:10:12.183577Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-12-05T16:10:12.183612Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-12-05T16:10:12.183644Z 0 [Warning] [MY-015696] [Server] TLS channel 'mysql_main' is not configured to require post-quantum key exchange algorithms; future TLS sessions may use a non-post-quantum key exchange algorithm because force_pqc is disabled
+2026-12-05T16:10:12.195741Z 0 [Warning] [MY-011810] [Server] Insecure configuration for --pid-file: Location '/var/run/mysqld' in the path is accessible to all OS users. Consider choosing a different directory.
+2026-12-05T16:10:12.215634Z 0 [Warning] [MY-015696] [Server] Plugin mysqlx reported: 'TLS channel 'mysqlx' is not configured to require post-quantum key exchange algorithms; future TLS sessions may use a non-post-quantum key exchange algorithm because force_pqc is disabled'
+2026-12-05T16:10:12.215881Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060, socket: /var/run/mysqld/mysqlx.sock
+2026-12-05T16:10:12.216060Z 0 [System] [MY-010931] [Server] /usr/sbin/mysqld: ready for connections. Version: '26.10.0'  socket: '/var/run/mysqld/mysqld.sock'  port: 3306  MySQL Community Server - GPL.

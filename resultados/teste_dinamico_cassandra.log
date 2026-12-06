@@ -1,0 +1,12 @@
+
+ count
+-------
+     2
+
+(1 rows)
+<stdin>:1:NoHostAvailable: ('Unable to complete the operation against any hosts', {<Host: 127.0.0.1:9042 datacenter1>: <Error from server: code=1003 [Error during truncate] message="Truncate failed on replica /172.17.0.2:7000 -> UNKNOWN">})
+<stdin>:1:NoHostAvailable: ('Unable to complete the operation against any hosts', {<Host: 127.0.0.1:9042 datacenter1>: <Error from server: code=1001 [Coordinator node overloaded] message="Server is shutting down">})
+
+Warnings :
+Aggregation query used without partition key
+

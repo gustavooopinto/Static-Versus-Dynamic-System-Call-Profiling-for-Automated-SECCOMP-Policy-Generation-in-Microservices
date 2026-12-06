@@ -1,0 +1,1 @@
+{ "influxdb": {"enable": "true", "image-name": "influxdb", "image-url": "influxdb:fixa"} }

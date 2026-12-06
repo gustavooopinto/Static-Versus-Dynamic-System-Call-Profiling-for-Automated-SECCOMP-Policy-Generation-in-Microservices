@@ -1,0 +1,8 @@
+2026-12-05 13:17:30+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:10.5.29+maria~ubu2004 started.
+2026-12-05 13:17:30+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+2026-12-05 13:17:30+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:10.5.29+maria~ubu2004 started.
+2026-12-05 13:17:30+00:00 [Note] [Entrypoint]: Initializing database files
+2026-12-05 13:17:32+00:00 [Note] [Entrypoint]: Database files initialized
+2026-12-05 13:17:32+00:00 [Note] [Entrypoint]: Starting temporary server
+2026-12-05 13:17:32+00:00 [Note] [Entrypoint]: Waiting for server startup
+sleep: cannot read realtime clock: Operation not permitted

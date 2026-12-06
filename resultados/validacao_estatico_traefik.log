@@ -1,0 +1,117 @@
+= 'traefik' is not a Traefik command: assuming shell execution.
+runtime: eventfd failed with 1
+fatal error: runtime: eventfd failed
+
+goroutine 1 gp=0x1b2c1b9e61e0 m=0 mp=0xd26d6c0 [running, locked to thread]:
+runtime.throw({0x69251e3?, 0x1b2c1bae4008?})
+	runtime/panic.go:1245 +0x48 fp=0x1b2c1bbbfab8 sp=0x1b2c1bbbfa88 pc=0x496a68
+runtime.netpollinit()
+	runtime/netpoll_epoll.go:46 +0x16a fp=0x1b2c1bbbfb28 sp=0x1b2c1bbbfab8 pc=0x45400a
+runtime.netpollGenericInit()
+	runtime/netpoll.go:224 +0x35 fp=0x1b2c1bbbfb40 sp=0x1b2c1bbbfb28 pc=0x453575
+internal/poll.runtime_pollServerInit()
+	runtime/netpoll.go:215 +0xf fp=0x1b2c1bbbfb50 sp=0x1b2c1bbbfb40 pc=0x49562f
+sync.(*Once).doSlow(0x0?, 0x1b2c1bbbfbd8?)
+	sync/once.go:78 +0xab fp=0x1b2c1bbbfba8 sp=0x1b2c1bbbfb50 pc=0x4aa46b
+sync.(*Once).Do(...)
+	sync/once.go:69
+internal/poll.(*pollDesc).init(0x1b2c1bbfa140, 0x1b2c1bbfa120)
+	internal/poll/fd_poll_runtime.go:39 +0x3c fp=0x1b2c1bbbfbc8 sp=0x1b2c1bbbfba8 pc=0x52911c
+internal/poll.(*FD).Init(0x1b2c1bbfa120, {0x689b83d?, 0x1b2c1bbfc048?}, 0x16?)
+	internal/poll/fd_unix.go:66 +0x45 fp=0x1b2c1bbbfbe8 sp=0x1b2c1bbbfbc8 pc=0x529dc5
+os.newFile(0x4, {0x1b2c1bbfc048, 0x16}, 0x1, 0x0)
+	os/file_unix.go:219 +0x178 fp=0x1b2c1bbbfc28 sp=0x1b2c1bbbfbe8 pc=0x53a978
+os.openFileNolog({0x1b2c1bbfc048, 0x16}, 0x0, 0x0)
+	os/file_unix.go:279 +0x1af fp=0x1b2c1bbbfc90 sp=0x1b2c1bbbfc28 pc=0x53abcf
+os.OpenFile({0x1b2c1bbfc048, 0x16}, 0x0, 0x0)
+	os/file.go:412 +0x3e fp=0x1b2c1bbbfcc0 sp=0x1b2c1bbbfc90 pc=0x537b5e
+os.Open(...)
+	os/file.go:390
+google.golang.org/protobuf/internal/detrand.binaryHash()
+	google.golang.org/protobuf@v1.36.12/internal/detrand/rand.go:46 +0x53 fp=0x1b2c1bbbfd88 sp=0x1b2c1bbbfcc0 pc=0xb7fd73
+google.golang.org/protobuf/internal/detrand.init()
+	google.golang.org/protobuf@v1.36.12/internal/detrand/rand.go:38 +0xf fp=0x1b2c1bbbfd98 sp=0x1b2c1bbbfd88 pc=0xb7fd0f
+runtime.doInit1(0xcf58af0)
+	runtime/proc.go:8154 +0xd5 fp=0x1b2c1bbbfeb8 sp=0x1b2c1bbbfd98 pc=0x469275
+runtime.doInit(...)
+	runtime/proc.go:8121
+runtime.main()
+	runtime/proc.go:269 +0x3b0 fp=0x1b2c1bbbffe0 sp=0x1b2c1bbbfeb8 pc=0x45a950
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x1b2c1bbbffe8 sp=0x1b2c1bbbffe0 pc=0x49f301
+
+goroutine 2 gp=0x1b2c1b9e6780 m=nil [force gc (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xca fp=0x1b2c1baeefa8 sp=0x1b2c1baeef88 pc=0x496b8a
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.forcegchelper()
+	runtime/proc.go:387 +0xb3 fp=0x1b2c1baeefe0 sp=0x1b2c1baeefa8 pc=0x45ac93
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x1b2c1baeefe8 sp=0x1b2c1baeefe0 pc=0x49f301
+created by runtime.init.7 in goroutine 1
+	runtime/proc.go:375 +0x1a
+
+goroutine 3 gp=0x1b2c1b9e6d20 m=nil [GC sweep wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xca fp=0x1b2c1baef788 sp=0x1b2c1baef768 pc=0x496b8a
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.bgsweep(0x1b2c1bafe000)
+	runtime/mgcsweep.go:279 +0x94 fp=0x1b2c1baef7c8 sp=0x1b2c1baef788 pc=0x442d54
+runtime.gcenable.gowrap1()
+	runtime/mgc.go:214 +0x17 fp=0x1b2c1baef7e0 sp=0x1b2c1baef7c8 pc=0x48b217
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x1b2c1baef7e8 sp=0x1b2c1baef7e0 pc=0x49f301
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:214 +0x66
+
+goroutine 4 gp=0x1b2c1b9e6f00 m=nil [GC scavenge wait]:
+runtime.gopark(0x1b2c1bafe000?, 0x6ce10f0?, 0x1?, 0x0?, 0x1b2c1b9e6f00?)
+	runtime/proc.go:474 +0xca fp=0x1b2c1baeff78 sp=0x1b2c1baeff58 pc=0x496b8a
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.(*scavengerState).park(0xd269500)
+	runtime/mgcscavenge.go:425 +0x49 fp=0x1b2c1baeffa8 sp=0x1b2c1baeff78 pc=0x440909
+runtime.bgscavenge(0x1b2c1bafe000)
+	runtime/mgcscavenge.go:653 +0x3c fp=0x1b2c1baeffc8 sp=0x1b2c1baeffa8 pc=0x440e5c
+runtime.gcenable.gowrap2()
+	runtime/mgc.go:215 +0x17 fp=0x1b2c1baeffe0 sp=0x1b2c1baeffc8 pc=0x48b1d7
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x1b2c1baeffe8 sp=0x1b2c1baeffe0 pc=0x49f301
+created by runtime.gcenable in goroutine 1
+	runtime/mgc.go:215 +0xa5
+
+goroutine 17 gp=0x1b2c1bb843c0 m=nil [GOMAXPROCS updater (idle)]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xca fp=0x1b2c1baea788 sp=0x1b2c1baea768 pc=0x496b8a
+runtime.goparkunlock(...)
+	runtime/proc.go:480
+runtime.updateMaxProcsGoroutine()
+	runtime/proc.go:7146 +0xe7 fp=0x1b2c1baea7e0 sp=0x1b2c1baea788 pc=0x468227
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x1b2c1baea7e8 sp=0x1b2c1baea7e0 pc=0x49f301
+created by runtime.defaultGOMAXPROCSUpdateEnable in goroutine 1
+	runtime/proc.go:7134 +0x37
+
+goroutine 18 gp=0x1b2c1bb84780 m=nil [select]:
+runtime.gopark(0x1b2c1baeafa8?, 0x2?, 0x4a?, 0x95?, 0x1b2c1baeaf84?)
+	runtime/proc.go:474 +0xca fp=0x1b2c1baeae08 sp=0x1b2c1baeade8 pc=0x496b8a
+runtime.selectgo(0x1b2c1baeafa8, 0x1b2c1baeaf80, 0x0?, 0x0, 0x0?, 0x1)
+	runtime/select.go:351 +0xa97 fp=0x1b2c1baeaf48 sp=0x1b2c1baeae08 pc=0x46d1d7
+github.com/desertbit/timer.timerRoutine()
+	github.com/desertbit/timer@v0.0.0-20180107155436-c41aec40b27f/timers.go:119 +0xa9 fp=0x1b2c1baeafe0 sp=0x1b2c1baeaf48 pc=0x66cdb89
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x1b2c1baeafe8 sp=0x1b2c1baeafe0 pc=0x49f301
+created by github.com/desertbit/timer.init.0 in goroutine 1
+	github.com/desertbit/timer@v0.0.0-20180107155436-c41aec40b27f/timers.go:15 +0x1a
+
+goroutine 19 gp=0x1b2c1bb84960 m=nil [finalizer wait]:
+runtime.gopark(0x0?, 0x0?, 0x0?, 0x0?, 0x0?)
+	runtime/proc.go:474 +0xca fp=0x1b2c1baeb620 sp=0x1b2c1baeb600 pc=0x496b8a
+runtime.runFinalizers()
+	runtime/mfinal.go:210 +0x107 fp=0x1b2c1baeb7e0 sp=0x1b2c1baeb620 pc=0x433de7
+runtime.goexit({})
+	runtime/asm_amd64.s:1264 +0x1 fp=0x1b2c1baeb7e8 sp=0x1b2c1baeb7e0 pc=0x49f301
+created by runtime.createfing in goroutine 1
+	runtime/mfinal.go:172 +0x3d

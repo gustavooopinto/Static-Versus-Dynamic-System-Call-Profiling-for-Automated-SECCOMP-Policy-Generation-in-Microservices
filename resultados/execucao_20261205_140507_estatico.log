@@ -1,0 +1,7 @@
+== 2026-12-05 14:05:07 | Etapa: estatico | Imagens: nginx httpd redis postgres mysql mariadb memcached mongo caddy traefik registry influxdb tomcat zookeeper cassandra rabbitmq wordpress node python | Treino: 60s | Log: resultados/execucao_20261205_140507_estatico.log
+---- A limpar a cache do Confine (confine/output/)
+---- [estático] nginx (nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3)
+AVISO: o Confine não gerou perfil para nginx (ver resultados/confine_nginx.log)
+---- [estático] httpd (httpd@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959)
+AVISO: o Confine não gerou perfil para httpd (ver resultados/confine_httpd.log)
+---- [estático] redis (redis@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed)

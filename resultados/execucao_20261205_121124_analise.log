@@ -1,0 +1,142 @@
+== 2026-12-05 12:11:24 | Etapa: analise | Imagens: nginx httpd redis postgres mysql mariadb memcached mongo caddy traefik registry influxdb tomcat zookeeper cassandra rabbitmq wordpress node python | Treino: 60s | Log: resultados/execucao_20261205_121124_analise.log
+---- Syscalls bloqueadas: estáticos
+Universo: 373 syscalls
+  caddy.seccomp.json: 246 bloqueadas
+  cassandra.seccomp.json: 105 bloqueadas
+  httpd.seccomp.json: 127 bloqueadas
+  influxdb.seccomp.json: 150 bloqueadas
+  mariadb.seccomp.json: 94 bloqueadas
+  memcached.seccomp.json: 164 bloqueadas
+  mongo.seccomp.json: 90 bloqueadas
+  mysql.seccomp.json: 101 bloqueadas
+  nginx.seccomp.json: 144 bloqueadas
+  node.seccomp.json: 135 bloqueadas
+  postgres.seccomp.json: 93 bloqueadas
+  python.seccomp.json: 105 bloqueadas
+  rabbitmq.seccomp.json: 103 bloqueadas
+  redis.seccomp.json: 104 bloqueadas
+  registry.seccomp.json: 131 bloqueadas
+  tomcat.seccomp.json: 95 bloqueadas
+  traefik.seccomp.json: 131 bloqueadas
+  wordpress.seccomp.json: 110 bloqueadas
+  zookeeper.seccomp.json: 134 bloqueadas
+---- Syscalls bloqueadas: dinâmicos
+Universo: 373 syscalls
+  caddy.seccomp.json: 282 bloqueadas
+  cassandra.seccomp.json: 238 bloqueadas
+  httpd.seccomp.json: 266 bloqueadas
+  influxdb.seccomp.json: 257 bloqueadas
+  mariadb.seccomp.json: 248 bloqueadas
+  memcached.seccomp.json: 274 bloqueadas
+  mongo.seccomp.json: 241 bloqueadas
+  mysql.seccomp.json: 245 bloqueadas
+  nginx.seccomp.json: 256 bloqueadas
+  node.seccomp.json: 271 bloqueadas
+  postgres.seccomp.json: 243 bloqueadas
+  python.seccomp.json: 269 bloqueadas
+  rabbitmq.seccomp.json: 240 bloqueadas
+  redis.seccomp.json: 256 bloqueadas
+  registry.seccomp.json: 285 bloqueadas
+  tomcat.seccomp.json: 255 bloqueadas
+  traefik.seccomp.json: 281 bloqueadas
+  wordpress.seccomp.json: 254 bloqueadas
+  zookeeper.seccomp.json: 257 bloqueadas
+---- Comparação
+== caddy
+  Permitidas: estático 127 | dinâmico 91
+  Cobertura (dinâmico ∩ estático / estático): 56/127 = 44.1%
+  Usadas na captura mas BLOQUEADAS pelo estático (35): ['accept4', 'bind', 'connect', 'dup3', 'epoll_create1', 'epoll_ctl', 'eventfd2', 'faccessat', 'fchdir', 'fchmod', 'fchownat', 'fsync', 'getpeername', 'getsockname', 'ioctl', 'keyctl', 'listen', 'mkdirat', 'mknodat', 'mount', 'pread64', 'recvfrom', 'renameat', 'rseq', 'seccomp', 'sendto', 'sethostname', 'setsid', 'setsockopt', 'socket', 'symlinkat', 'sysinfo', 'umask', 'uname', 'unlinkat']
+== cassandra
+  Permitidas: estático 268 | dinâmico 135
+  Cobertura (dinâmico ∩ estático / estático): 123/268 = 45.9%
+  Usadas na captura mas BLOQUEADAS pelo estático (12): ['clock_nanosleep', 'epoll_create', 'fchownat', 'mknodat', 'mlockall', 'recvmmsg', 'seccomp', 'sendmmsg', 'set_mempolicy', 'sethostname', 'setsid', 'symlinkat']
+== httpd
+  Permitidas: estático 246 | dinâmico 107
+  Cobertura (dinâmico ∩ estático / estático): 98/246 = 39.8%
+  Usadas na captura mas BLOQUEADAS pelo estático (9): ['eventfd2', 'fchownat', 'mknodat', 'pselect6', 'rseq', 'sched_getaffinity', 'seccomp', 'sethostname', 'symlinkat']
+== influxdb
+  Permitidas: estático 223 | dinâmico 116
+  Cobertura (dinâmico ∩ estático / estático): 99/223 = 44.4%
+  Usadas na captura mas BLOQUEADAS pelo estático (17): ['accept4', 'dup3', 'epoll_create1', 'epoll_ctl', 'eventfd2', 'fdatasync', 'flock', 'fsync', 'keyctl', 'mkdirat', 'mknodat', 'pread64', 'pwrite64', 'rseq', 'seccomp', 'sethostname', 'symlinkat']
+== mariadb
+  Permitidas: estático 279 | dinâmico 125
+  Cobertura (dinâmico ∩ estático / estático): 121/279 = 43.4%
+  Usadas na captura mas BLOQUEADAS pelo estático (4): ['clock_nanosleep', 'restart_syscall', 'rseq', 'seccomp']
+== memcached
+  Permitidas: estático 209 | dinâmico 99
+  Cobertura (dinâmico ∩ estático / estático): 84/209 = 40.2%
+  Usadas na captura mas BLOQUEADAS pelo estático (15): ['clock_nanosleep', 'dup3', 'fchdir', 'fchownat', 'keyctl', 'mkdirat', 'mknodat', 'mount', 'rseq', 'sched_getaffinity', 'sched_yield', 'seccomp', 'sethostname', 'symlinkat', 'unlinkat']
+== mongo
+  Permitidas: estático 283 | dinâmico 132
+  Cobertura (dinâmico ∩ estático / estático): 129/283 = 45.6%
+  Usadas na captura mas BLOQUEADAS pelo estático (3): ['get_mempolicy', 'seccomp', 'set_mempolicy']
+== mysql
+  Permitidas: estático 272 | dinâmico 128
+  Cobertura (dinâmico ∩ estático / estático): 120/272 = 44.1%
+  Usadas na captura mas BLOQUEADAS pelo estático (8): ['clock_nanosleep', 'dup3', 'keyctl', 'mkdirat', 'mknodat', 'rseq', 'seccomp', 'sethostname']
+== nginx
+  Permitidas: estático 229 | dinâmico 117
+  Cobertura (dinâmico ∩ estático / estático): 107/229 = 46.7%
+  Usadas na captura mas BLOQUEADAS pelo estático (10): ['dup3', 'epoll_create1', 'fchownat', 'keyctl', 'mkdirat', 'mknodat', 'rseq', 'seccomp', 'sethostname', 'symlinkat']
+== node
+  Permitidas: estático 238 | dinâmico 102
+  Cobertura (dinâmico ∩ estático / estático): 91/238 = 38.2%
+  Usadas na captura mas BLOQUEADAS pelo estático (11): ['clock_nanosleep', 'fchdir', 'fchownat', 'keyctl', 'mkdirat', 'mknodat', 'mount', 'rseq', 'seccomp', 'sethostname', 'symlinkat']
+== postgres
+  Permitidas: estático 280 | dinâmico 130
+  Cobertura (dinâmico ∩ estático / estático): 123/280 = 43.9%
+  Usadas na captura mas BLOQUEADAS pelo estático (7): ['clock_nanosleep', 'eventfd2', 'mknodat', 'rseq', 'seccomp', 'sethostname', 'symlinkat']
+== python
+  Permitidas: estático 268 | dinâmico 104
+  Cobertura (dinâmico ∩ estático / estático): 100/268 = 37.3%
+  Usadas na captura mas BLOQUEADAS pelo estático (4): ['keyctl', 'mount', 'rseq', 'seccomp']
+== rabbitmq
+  Permitidas: estático 270 | dinâmico 133
+  Cobertura (dinâmico ∩ estático / estático): 131/270 = 48.5%
+  Usadas na captura mas BLOQUEADAS pelo estático (2): ['rseq', 'seccomp']
+== redis
+  Permitidas: estático 269 | dinâmico 117
+  Cobertura (dinâmico ∩ estático / estático): 111/269 = 41.3%
+  Usadas na captura mas BLOQUEADAS pelo estático (6): ['fchownat', 'mknodat', 'rseq', 'seccomp', 'sethostname', 'symlinkat']
+== registry
+  Permitidas: estático 242 | dinâmico 88
+  Cobertura (dinâmico ∩ estático / estático): 81/242 = 33.5%
+  Usadas na captura mas BLOQUEADAS pelo estático (7): ['eventfd2', 'fchownat', 'keyctl', 'mknodat', 'rseq', 'seccomp', 'symlinkat']
+== tomcat
+  Permitidas: estático 278 | dinâmico 118
+  Cobertura (dinâmico ∩ estático / estático): 115/278 = 41.4%
+  Usadas na captura mas BLOQUEADAS pelo estático (3): ['clock_nanosleep', 'rseq', 'seccomp']
+== traefik
+  Permitidas: estático 242 | dinâmico 92
+  Cobertura (dinâmico ∩ estático / estático): 86/242 = 35.5%
+  Usadas na captura mas BLOQUEADAS pelo estático (6): ['eventfd2', 'fchownat', 'keyctl', 'mknodat', 'rseq', 'seccomp']
+== wordpress
+  Permitidas: estático 263 | dinâmico 119
+  Cobertura (dinâmico ∩ estático / estático): 115/263 = 43.7%
+  Usadas na captura mas BLOQUEADAS pelo estático (4): ['clock_nanosleep', 'rseq', 'seccomp', 'sethostname']
+== zookeeper
+  Permitidas: estático 239 | dinâmico 116
+  Cobertura (dinâmico ∩ estático / estático): 106/239 = 44.4%
+  Usadas na captura mas BLOQUEADAS pelo estático (10): ['clock_nanosleep', 'dup3', 'keyctl', 'mkdirat', 'mknodat', 'rseq', 'seccomp', 'sethostname', 'setsid', 'symlinkat']
+---- Validação (últimas execuções)
+2026-12-05 02:29:15  cassandra  estatico  running   0           running       0             OK
+2026-12-05 02:30:51  cassandra  dinamico  running   2           running       6             FALHA
+2026-12-05 02:31:39  rabbitmq   estatico  running   0           running       0             OK
+2026-12-05 02:32:28  rabbitmq   dinamico  running   0           running       0             OK
+2026-12-05 02:32:56  wordpress  estatico  running   0           running       0             OK
+2026-12-05 02:33:24  wordpress  dinamico  running   0           running       0             OK
+2026-12-05 02:33:38  node       estatico  running   0           running       0             OK
+2026-12-05 02:34:11  node       dinamico  running   1           running       2             FALHA
+2026-12-05 02:34:24  python     estatico  running   0           running       0             OK
+2026-12-05 02:34:39  python     dinamico  running   0           running       0             OK
+2026-12-05 10:45:57  memcached  estatico  running   0           running       0             OK
+2026-12-05 10:46:16  memcached  dinamico  running   0           running       0             OK
+2026-12-05 10:46:32  caddy      estatico  created   -           -             0             FALHA
+2026-12-05 10:46:52  caddy      dinamico  running   0           running       0             OK
+2026-12-05 10:47:08  traefik    estatico  exited    -           -             0             FALHA
+2026-12-05 10:47:27  traefik    dinamico  running   0           running       0             OK
+2026-12-05 10:47:43  registry   estatico  exited    -           -             0             FALHA
+2026-12-05 10:48:02  registry   dinamico  running   0           running       0             OK
+2026-12-05 12:06:22  caddy      estatico  exited    -           -             0             FALHA
+2026-12-05 12:06:41  caddy      dinamico  running   0           running       0             OK
+== 2026-12-05 12:11:24 | Concluído. Log: resultados/execucao_20261205_121124_analise.log

@@ -1,0 +1,54 @@
+== H1: syscalls bloqueadas (de 373), Wilcoxon exato bilateral; dif = dinamico - estatico ==
+  estatico g231 (principal): n=19 (pares sem diferenca: 0); mediana estatico=119, mediana dinamico=256; p=<0.0001; rank-biserial=+1.000
+  estatico g223 (sensibilidade): n=19 (pares sem diferenca: 0); mediana estatico=110, mediana dinamico=256; p=<0.0001; rank-biserial=+1.000
+
+== H2: falhas de validacao, McNemar exato bilateral ==
+  n=19; falham so no estatico (b)=5 ['caddy', 'influxdb', 'postgres', 'registry', 'traefik']; falham so no dinamico (c)=3 ['cassandra', 'mariadb', 'node']; falham nos dois=0 []
+  taxa de falsos positivos: estatico=5/19, dinamico=3/19; p=0.7266
+  base (padrao): 0/19 falham
+  Linhas usadas (ultima de cada imagem/metodo):
+    2026-12-05 16:14:25  caddy      estatico  FALHA
+    2026-12-05 16:14:44  caddy      dinamico  OK
+    2026-12-05 16:20:00  cassandra  estatico  OK
+    2026-12-05 16:21:37  cassandra  dinamico  FALHA
+    2026-12-05 16:07:41  httpd      estatico  OK
+    2026-12-05 16:08:00  httpd      dinamico  OK
+    2026-12-05 16:16:13  influxdb   estatico  FALHA
+    2026-12-05 16:16:37  influxdb   dinamico  OK
+    2026-12-05 16:12:10  mariadb    estatico  OK
+    2026-12-05 16:12:43  mariadb    dinamico  FALHA
+    2026-12-05 16:13:02  memcached  estatico  OK
+    2026-12-05 16:13:21  memcached  dinamico  OK
+    2026-12-05 16:13:45  mongo      estatico  OK
+    2026-12-05 16:14:09  mongo      dinamico  OK
+    2026-12-05 16:10:47  mysql      estatico  OK
+    2026-12-05 16:11:36  mysql      dinamico  OK
+    2026-12-05 16:07:04  nginx      estatico  OK
+    2026-12-05 16:07:22  nginx      dinamico  OK
+    2026-12-05 16:24:32  node       estatico  OK
+    2026-12-05 16:25:06  node       dinamico  FALHA
+    2026-12-05 16:09:04  postgres   estatico  FALHA
+    2026-12-05 16:09:58  postgres   dinamico  OK
+    2026-12-05 16:25:22  python     estatico  OK
+    2026-12-05 16:25:37  python     dinamico  OK
+    2026-12-05 16:22:28  rabbitmq   estatico  OK
+    2026-12-05 16:23:18  rabbitmq   dinamico  OK
+    2026-12-05 16:08:22  redis      estatico  OK
+    2026-12-05 16:08:43  redis      dinamico  OK
+    2026-12-05 16:15:34  registry   estatico  FALHA
+    2026-12-05 16:15:52  registry   dinamico  OK
+    2026-12-05 16:17:01  tomcat     estatico  OK
+    2026-12-05 16:17:25  tomcat     dinamico  OK
+    2026-12-05 16:14:59  traefik    estatico  FALHA
+    2026-12-05 16:15:18  traefik    dinamico  OK
+    2026-12-05 16:23:47  wordpress  estatico  OK
+    2026-12-05 16:24:17  wordpress  dinamico  OK
+    2026-12-05 16:17:53  zookeeper  estatico  OK
+    2026-12-05 16:18:20  zookeeper  dinamico  OK
+
+== Holm sobre as hipoteses principais (H1, H2) ==
+  H1: p=<0.0001 -> ajustado <0.0001; H2: p=0.7266 -> ajustado 0.7266
+
+== Exploratorio: CVEs neutralizados, Wilcoxon exato bilateral; dif = dinamico - estatico ==
+  estatico g231: n=19; mediana estatico=21, mediana dinamico=32; p=0.0098; rank-biserial=+0.658 (sem correcao: exploratorio)
+  estatico g223: n=19; mediana estatico=22, mediana dinamico=32; p=0.0133; rank-biserial=+0.649 (sem correcao: exploratorio)

@@ -1,0 +1,11 @@
+--------------
+DROP DATABASE u
+--------------
+
+ERROR 1010 (HY000) at line 1: Error dropping database (can't rmdir './u', errno: 1 "Operation not permitted")
+id
+2
+3
+4
+Table	Op	Msg_type	Msg_text
+u.b	analyze	status	OK

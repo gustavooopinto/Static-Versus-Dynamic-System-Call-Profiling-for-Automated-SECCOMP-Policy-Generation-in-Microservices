@@ -1,0 +1,150 @@
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            8086
+
+Document Path:          /naoexiste
+Document Length:        534 bytes
+
+Concurrency Level:      50
+Time taken for tests:   0.060 seconds
+Complete requests:      500
+Failed requests:        0
+Total transferred:      413500 bytes
+HTML transferred:       267000 bytes
+Requests per second:    8319.74 [#/sec] (mean)
+Time per request:       6.010 [ms] (mean)
+Time per request:       0.120 [ms] (mean, across all concurrent requests)
+Transfer rate:          6719.17 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    1   0.7      1       4
+Processing:     1    4   2.5      3      13
+Waiting:        1    3   2.4      2      12
+Total:          1    5   2.5      4      14
+
+Percentage of the requests served within a certain time (ms)
+  50%      4
+  66%      5
+  75%      6
+  80%      6
+  90%      9
+  95%     11
+  98%     13
+  99%     14
+ 100%     14 (longest request)
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Finished 500 requests
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            8086
+
+Document Path:          /ping
+Document Length:        0 bytes
+
+Concurrency Level:      10
+Time taken for tests:   0.038 seconds
+Complete requests:      500
+Failed requests:        0
+Total transferred:      69500 bytes
+HTML transferred:       0 bytes
+Requests per second:    13297.87 [#/sec] (mean)
+Time per request:       0.752 [ms] (mean)
+Time per request:       0.075 [ms] (mean, across all concurrent requests)
+Transfer rate:          1805.08 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    0   0.2      0       1
+Waiting:        0    0   0.2      0       1
+Total:          0    1   0.2      1       2
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      1
+  80%      1
+  90%      1
+  95%      1
+  98%      1
+  99%      1
+ 100%      2 (longest request)
+This is ApacheBench, Version 2.3 <$Revision$>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Completed 600 requests
+Completed 700 requests
+Completed 800 requests
+Completed 900 requests
+Completed 1000 requests
+Finished 1000 requests
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            8086
+
+Document Path:          /ping
+Document Length:        0 bytes
+
+Concurrency Level:      50
+Time taken for tests:   0.023 seconds
+Complete requests:      1000
+Failed requests:        0
+Keep-Alive requests:    1000
+Total transferred:      163000 bytes
+HTML transferred:       0 bytes
+Requests per second:    43917.44 [#/sec] (mean)
+Time per request:       1.138 [ms] (mean)
+Time per request:       0.023 [ms] (mean, across all concurrent requests)
+Transfer rate:          6990.76 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.3      0       3
+Processing:     0    1   0.8      1       7
+Waiting:        0    1   0.8      1       7
+Total:          0    1   0.9      1       7
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      1
+  80%      1
+  90%      2
+  95%      3
+  98%      4
+  99%      4
+ 100%      7 (longest request)

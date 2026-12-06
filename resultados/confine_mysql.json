@@ -1,0 +1,1 @@
+{ "mysql": {"enable": "true", "image-name": "mysql", "image-url": "mysql:fixa", "options": "--env=MYSQL_ROOT_PASSWORD=teste"} }

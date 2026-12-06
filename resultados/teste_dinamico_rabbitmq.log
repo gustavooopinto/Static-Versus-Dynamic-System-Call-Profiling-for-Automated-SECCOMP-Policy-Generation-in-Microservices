@@ -1,0 +1,27 @@
+id: test-162259-991, starting consumer #0
+id: test-162259-991, starting consumer #0, channel #0
+id: test-162259-991, starting consumer #1
+id: test-162259-991, starting consumer #1, channel #0
+id: test-162259-991, starting producer #0
+id: test-162259-991, starting producer #0, channel #0
+id: test-162259-991, starting producer #1
+id: test-162259-991, starting producer #1, channel #0
+id: test-162259-991, time 1.001 s, sent: 13923 msg/s, received: 24059 msg/s, min/median/75th/95th/99th/max consumer latency: 8500/109703/132698/163619/172846/176428 µs
+id: test-162259-991, time 2.001 s, sent: 15007 msg/s, received: 29618 msg/s, min/median/75th/95th/99th/max consumer latency: 68866/130966/150864/168626/177886/186848 µs
+id: test-162259-991, time 3.001 s, sent: 14206 msg/s, received: 28380 msg/s, min/median/75th/95th/99th/max consumer latency: 53692/143286/167230/224163/233805/265572 µs
+id: test-162259-991, time 4.001 s, sent: 14006 msg/s, received: 28076 msg/s, min/median/75th/95th/99th/max consumer latency: 53554/152790/176290/201421/219567/227675 µs
+id: test-162259-991, time 5.001 s, sent: 14879 msg/s, received: 30183 msg/s, min/median/75th/95th/99th/max consumer latency: 72009/142319/159721/187109/198509/240179 µs
+id: test-162259-991, time 6.001 s, sent: 15093 msg/s, received: 28485 msg/s, min/median/75th/95th/99th/max consumer latency: 95132/161103/174619/216355/235982/249756 µs
+id: test-162259-991, time 7.001 s, sent: 13229 msg/s, received: 28115 msg/s, min/median/75th/95th/99th/max consumer latency: 80223/170230/186892/212378/232271/245247 µs
+id: test-162259-991, time 8.001 s, sent: 13773 msg/s, received: 27431 msg/s, min/median/75th/95th/99th/max consumer latency: 53775/155754/179760/206173/226968/238661 µs
+id: test-162259-991, time 9.001 s, sent: 15126 msg/s, received: 30063 msg/s, min/median/75th/95th/99th/max consumer latency: 37484/133349/160495/222636/235887/270631 µs
+id: test-162259-991, time 10.001 s, sent: 15426 msg/s, received: 30910 msg/s, min/median/75th/95th/99th/max consumer latency: 48201/130569/157215/179984/191318/200208 µs
+id: test-162259-991, time 11.001 s, sent: 14433 msg/s, received: 28248 msg/s, min/median/75th/95th/99th/max consumer latency: 64869/150239/172433/209909/224725/238259 µs
+id: test-162259-991, time 12.001 s, sent: 12584 msg/s, received: 25403 msg/s, min/median/75th/95th/99th/max consumer latency: 106213/181431/195926/219888/240648/257168 µs
+id: test-162259-991, time 13.001 s, sent: 15048 msg/s, received: 29442 msg/s, min/median/75th/95th/99th/max consumer latency: 49842/155065/170309/188718/199605/216133 µs
+id: test-162259-991, time 14.001 s, sent: 14690 msg/s, received: 30522 msg/s, min/median/75th/95th/99th/max consumer latency: 46474/143830/162966/186071/214219/225178 µs
+id: test-162259-991, time 15.001 s, sent: 14902 msg/s, received: 29417 msg/s, min/median/75th/95th/99th/max consumer latency: 43984/129509/173728/194430/204501/227161 µs
+test stopped (Reached time limit)
+id: test-162259-991, sending rate avg: 14273 msg/s
+id: test-162259-991, receiving rate avg: 28485 msg/s
+id: test-162259-991, consumer latency min/median/75th/95th/99th/max 18444/147831/170091/201109/226429/255122 µs

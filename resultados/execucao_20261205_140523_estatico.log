@@ -1,0 +1,41 @@
+== 2026-12-05 14:05:23 | Etapa: estatico | Imagens: nginx httpd redis postgres mysql mariadb memcached mongo caddy traefik registry influxdb tomcat zookeeper cassandra rabbitmq wordpress node python | Treino: 60s | Log: resultados/execucao_20261205_140523_estatico.log
+---- A limpar a cache do Confine (confine/output/)
+---- [estático] nginx (nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3)
+Container Name: nginx Num of filtered syscalls (original): 156
+---- [estático] httpd (httpd@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959)
+Container Name: httpd Num of filtered syscalls (original): 139
+---- [estático] redis (redis@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed)
+Container Name: redis Num of filtered syscalls (original): 117
+---- [estático] postgres (postgres@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e)
+Container Name: postgres Num of filtered syscalls (original): 101
+---- [estático] mysql (mysql@sha256:144d9b5b956be348519c6f034d80eb62757c737a5b8991fb4e49bb941b28939d)
+Container Name: mysql Num of filtered syscalls (original): 110
+---- [estático] mariadb (mariadb@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c)
+Container Name: mariadb Num of filtered syscalls (original): 102
+---- [estático] memcached (memcached@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923)
+Container Name: memcached Num of filtered syscalls (original): 177
+---- [estático] mongo (mongo@sha256:f3ab7aaf2a3e69494655e418eb450569a0bb6a1a913c3dc624245a0000bfaf4b)
+Container Name: mongo Num of filtered syscalls (original): 99
+---- [estático] caddy (caddy@sha256:4851e54a46b206517c574821bb5cc67f170d2156041e9fbc4c9193b45e84a75b)
+Container Name: caddy Num of filtered syscalls (original): 250
+---- [estático] traefik (traefik@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17)
+Container Name: traefik Num of filtered syscalls (original): 133
+---- [estático] registry (registry@sha256:82f6ff4a7f982960c8aa51617fea3aabc485df6e55cce80d22deb1de36f1bc3c)
+Container Name: registry Num of filtered syscalls (original): 133
+---- [estático] influxdb (influxdb@sha256:94e98bf5a07587c91bac4f6059aa2ddc172cd246bbd296852a30654192a38a03)
+Container Name: influxdb Num of filtered syscalls (original): 159
+---- [estático] tomcat (tomcat@sha256:a557ebf641d4b4cd52bcbe2eab0428e4fbb32906f1e9141a94e6d5ee93ffbdab)
+Container Name: tomcat Num of filtered syscalls (original): 106
+---- [estático] zookeeper (zookeeper@sha256:43d5d54d5298aa5a3cc045395c0018cfe7f889492f7483db6f350f3297ff11b7)
+Container Name: zookeeper Num of filtered syscalls (original): 145
+---- [estático] cassandra (cassandra@sha256:2f273c245a9252da83fae68a926036c4ed7988c69a847c7b6e73e8f802eada31)
+Container Name: cassandra Num of filtered syscalls (original): 114
+---- [estático] rabbitmq (rabbitmq@sha256:081a2fa04e33290157429b45fd6ec58ac4ed4007d7851fdc33d9d18f626699d7)
+Container Name: rabbitmq Num of filtered syscalls (original): 113
+---- [estático] wordpress (wordpress@sha256:5514072bf6fadd563e98959724880fbc0afb99455a8644e878d373aabf7706d5)
+Container Name: wordpress Num of filtered syscalls (original): 120
+---- [estático] node (lc/node-app:1)
+Container Name: node Num of filtered syscalls (original): 143
+---- [estático] python (lc/python-app:1)
+Container Name: python Num of filtered syscalls (original): 113
+== 2026-12-05 16:06:40 | Concluído. Log: resultados/execucao_20261205_140523_estatico.log

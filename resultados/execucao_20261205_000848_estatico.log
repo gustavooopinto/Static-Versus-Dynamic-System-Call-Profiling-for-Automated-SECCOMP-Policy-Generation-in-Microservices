@@ -1,0 +1,5 @@
+== 2026-12-05 00:08:48 | Etapa: estatico | Imagens: memcached | Treino: 60s | Log: resultados/execucao_20261205_000848_estatico.log
+---- A limpar a cache do Confine (confine/output/)
+---- [estático] memcached (memcached@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923)
+Container Name: memcached Num of filtered syscalls (original): 167
+== 2026-12-05 00:14:59 | Concluído. Log: resultados/execucao_20261205_000848_estatico.log

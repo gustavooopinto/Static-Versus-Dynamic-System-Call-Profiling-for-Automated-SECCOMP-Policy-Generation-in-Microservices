@@ -1,0 +1,26 @@
+dropping old tables...
+NOTICE:  table "pgbench_accounts" does not exist, skipping
+NOTICE:  table "pgbench_branches" does not exist, skipping
+NOTICE:  table "pgbench_history" does not exist, skipping
+NOTICE:  table "pgbench_tellers" does not exist, skipping
+creating tables...
+generating data (client-side)...
+100000 of 100000 tuples (100%) of pgbench_accounts done (elapsed 0.01 s, remaining 0.00 s)
+vacuuming...
+creating primary keys...
+done in 0.19 s (drop tables 0.00 s, create tables 0.02 s, client-side generate 0.11 s, vacuum 0.04 s, primary keys 0.03 s).
+pgbench (19.0 (Debian 19.0-2.pgdg13+1))
+starting vacuum...end.
+transaction type: <builtin: select only>
+scaling factor: 1
+query mode: simple
+number of clients: 1
+number of threads: 1
+maximum number of tries: 1
+duration: 30 s
+number of transactions actually processed: 360435
+number of failed transactions: 0 (0.000%)
+latency average = 0.083 ms
+initial connection time = 1.988 ms
+tps = 12015.204892 (without initial connection time)
+VACUUM

@@ -1,0 +1,106 @@
+ZooKeeper JMX enabled by default
+Using config: /conf/zoo.cfg
+2026-12-05 17:03:27,010 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@179] - Reading configuration from: /conf/zoo.cfg
+2026-12-05 17:03:27,019 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@439] - clientPort is not set
+2026-12-05 17:03:27,019 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@452] - secureClientPort is not set
+2026-12-05 17:03:27,020 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@468] - observerMasterPort is not set
+2026-12-05 17:03:27,020 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@485] - metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-12-05 17:03:27,030 [myid:] - ERROR [main:o.a.z.s.q.QuorumPeerConfig@716] - Invalid configuration, only one server specified (ignoring)
+2026-12-05 17:03:27,033 [myid:1] - INFO  [main:o.a.z.a.ZKAuditProvider$AuditState@61] - ZooKeeper audit is disabled.
+2026-12-05 17:03:27,036 [myid:1] - INFO  [main:o.a.z.s.DatadirCleanupManager@78] - autopurge.snapRetainCount set to 3
+2026-12-05 17:03:27,036 [myid:1] - INFO  [main:o.a.z.s.DatadirCleanupManager@79] - autopurge.purgeInterval set to 0
+2026-12-05 17:03:27,037 [myid:1] - INFO  [main:o.a.z.s.DatadirCleanupManager@101] - Purge task is not scheduled.
+2026-12-05 17:03:27,037 [myid:1] - WARN  [main:o.a.z.s.q.QuorumPeerMain@141] - Either no config or no quorum defined in config, running in standalone mode
+2026-12-05 17:03:27,040 [myid:1] - INFO  [main:o.a.z.j.ManagedUtil@46] - Log4j 1.2 jmx support not found; jmx disabled.
+2026-12-05 17:03:27,041 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@179] - Reading configuration from: /conf/zoo.cfg
+2026-12-05 17:03:27,043 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@439] - clientPort is not set
+2026-12-05 17:03:27,043 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@452] - secureClientPort is not set
+2026-12-05 17:03:27,043 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@468] - observerMasterPort is not set
+2026-12-05 17:03:27,043 [myid:1] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@485] - metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-12-05 17:03:27,043 [myid:1] - ERROR [main:o.a.z.s.q.QuorumPeerConfig@716] - Invalid configuration, only one server specified (ignoring)
+2026-12-05 17:03:27,044 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServerMain@124] - Starting server
+2026-12-05 17:03:27,049 [myid:1] - INFO  [main:o.a.z.s.ServerMetrics@58] - ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@22e357dc
+2026-12-05 17:03:27,069 [myid:1] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@51] - ACL digest algorithm is: SHA1
+2026-12-05 17:03:27,070 [myid:1] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@65] - zookeeper.DigestAuthenticationProvider.enabled = true
+2026-12-05 17:03:27,073 [myid:1] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@125] - zookeeper.snapshot.trust.empty : false
+2026-12-05 17:03:27,092 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+2026-12-05 17:03:27,093 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -   ______                  _                                          
+2026-12-05 17:03:27,094 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -  |___  /                 | |                                         
+2026-12-05 17:03:27,094 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -     / /    ___     ___   | | __   ___    ___   _ __     ___   _ __   
+2026-12-05 17:03:27,094 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -    / /    / _ \   / _ \  | |/ /  / _ \  / _ \ | '_ \   / _ \ | '__|
+2026-12-05 17:03:27,094 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -   / /__  | (_) | | (_) | |   <  |  __/ |  __/ | |_) | |  __/ | |    
+2026-12-05 17:03:27,094 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -  /_____|  \___/   \___/  |_|\_\  \___|  \___| | .__/   \___| |_|
+2026-12-05 17:03:27,094 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               | |                     
+2026-12-05 17:03:27,095 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               |_|                     
+2026-12-05 17:03:27,095 [myid:1] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+2026-12-05 17:03:27,100 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:zookeeper.version=3.10.0-9d27023d8673c990d4a39bd42756f621c0695ae8, built on 2026-11-10 17:00 UTC
+2026-12-05 17:03:27,100 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:host.name=3c58cf21b452
+2026-12-05 17:03:27,100 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.version=17.0.21.1
+2026-12-05 17:03:27,100 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.vendor=Eclipse Adoptium
+2026-12-05 17:03:27,100 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.home=/opt/java/openjdk
+2026-12-05 17:03:27,100 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.class.path=/apache-zookeeper-3.10.0-bin/bin/../zookeeper-metrics-providers/zookeeper-prometheus-metrics/target/classes:/apache-zookeeper-3.10.0-bin/bin/../zookeeper-server/target/classes:/apache-zookeeper-3.10.0-bin/bin/../build/classes:/apache-zookeeper-3.10.0-bin/bin/../zookeeper-metrics-providers/zookeeper-prometheus-metrics/target/lib/*.jar:/apache-zookeeper-3.10.0-bin/bin/../zookeeper-server/target/lib/*.jar:/apache-zookeeper-3.10.0-bin/bin/../build/lib/*.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/zookeeper-prometheus-metrics-3.10.0.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/zookeeper-jute-3.10.0.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/zookeeper-3.10.0.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/snappy-java-1.1.10.5.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/slf4j-api-2.0.13.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-tracer-otel-agent-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-tracer-otel-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-tracer-initializer-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-tracer-common-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-model-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-instrumentation-jvm-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-exposition-textformats-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-exposition-formats-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-exporter-servlet-jakarta-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-exporter-httpserver-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-exporter-common-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-core-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/prometheus-metrics-config-1.3.10.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-transport-native-unix-common-4.1.138.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-transport-native-epoll-4.1.138.Final-linux-x86_64.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-transport-classes-epoll-4.1.138.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-transport-4.1.138.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-tcnative-classes-2.0.84.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.84.Final-windows-x86_64.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.84.Final-osx-x86_64.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.84.Final-osx-aarch_64.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.84.Final-linux-x86_64.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.84.Final-linux-aarch_64.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-tcnative-boringssl-static-2.0.84.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-resolver-4.1.138.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-handler-4.1.138.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-common-4.1.138.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-codec-4.1.138.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/netty-buffer-4.1.138.Final.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/metrics-core-4.1.12.1.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/logback-core-1.5.37.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/logback-classic-1.5.37.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jline-3.30.14.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jetty-util-12.1.12.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jetty-session-12.1.12.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jetty-server-12.1.12.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jetty-security-12.1.12.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jetty-io-12.1.12.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jetty-http-12.1.12.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jetty-ee10-servlet-12.1.12.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jakarta.servlet-api-6.0.0.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jackson-databind-2.22.3.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jackson-core-2.22.3.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/jackson-annotations-2.22.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/dnsjava-3.5.1.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/datasketches-memory-4.1.0.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/datasketches-java-7.0.1.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/commons-io-2.17.0.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/commons-cli-1.5.0.jar:/apache-zookeeper-3.10.0-bin/bin/../lib/audience-annotations-0.12.0.jar:/apache-zookeeper-3.10.0-bin/bin/../zookeeper-*.jar:/apache-zookeeper-3.10.0-bin/bin/../zookeeper-server/src/main/resources/lib/*.jar:/conf:
+2026-12-05 17:03:27,100 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib
+2026-12-05 17:03:27,101 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.io.tmpdir=/tmp
+2026-12-05 17:03:27,101 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:java.compiler=<NA>
+2026-12-05 17:03:27,101 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:os.name=Linux
+2026-12-05 17:03:27,102 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:os.arch=amd64
+2026-12-05 17:03:27,102 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:os.version=6.6.87.2-microsoft-standard-WSL2
+2026-12-05 17:03:27,102 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:user.name=zookeeper
+2026-12-05 17:03:27,103 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:user.home=/home/zookeeper
+2026-12-05 17:03:27,103 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:user.dir=/apache-zookeeper-3.10.0-bin
+2026-12-05 17:03:27,103 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:jvm.memory.free=103MB
+2026-12-05 17:03:27,103 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:jvm.memory.max=1000MB
+2026-12-05 17:03:27,103 [myid:1] - INFO  [main:o.a.z.Environment@98] - Server environment:jvm.memory.total=124MB
+2026-12-05 17:03:27,104 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@151] - zookeeper.enableEagerACLCheck = false
+2026-12-05 17:03:27,104 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@164] - zookeeper.digest.enabled = true
+2026-12-05 17:03:27,104 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@168] - zookeeper.closeSessionTxn.enabled = true
+2026-12-05 17:03:27,104 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@2292] - zookeeper.serializeLastProcessedZxid.enabled = true
+2026-12-05 17:03:27,105 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1606] - zookeeper.flushDelay = 0 ms
+2026-12-05 17:03:27,105 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1615] - zookeeper.maxWriteQueuePollTime = 0 ms
+2026-12-05 17:03:27,105 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1624] - zookeeper.maxBatchSize=1000
+2026-12-05 17:03:27,105 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@289] - zookeeper.intBufferStartingSizeBytes = 1024
+2026-12-05 17:03:27,106 [myid:1] - INFO  [main:o.a.z.s.BlueThrottle@141] - Weighed connection throttling is disabled
+2026-12-05 17:03:27,107 [myid:1] - INFO  [main:o.a.z.s.AuthenticationHelper@66] - zookeeper.enforce.auth.enabled = false
+2026-12-05 17:03:27,107 [myid:1] - INFO  [main:o.a.z.s.AuthenticationHelper@67] - zookeeper.enforce.auth.schemes = []
+2026-12-05 17:03:27,109 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1416] - minSessionTimeout set to 4000 ms
+2026-12-05 17:03:27,109 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1425] - maxSessionTimeout set to 40000 ms
+2026-12-05 17:03:27,110 [myid:1] - INFO  [main:o.a.z.s.ResponseCache@50] - getData response cache size is initialized with value 400.
+2026-12-05 17:03:27,110 [myid:1] - INFO  [main:o.a.z.s.ResponseCache@50] - getChildren response cache size is initialized with value 400.
+2026-12-05 17:03:27,111 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@109] - zookeeper.pathStats.slotCapacity = 60
+2026-12-05 17:03:27,111 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@110] - zookeeper.pathStats.slotDuration = 15
+2026-12-05 17:03:27,111 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@111] - zookeeper.pathStats.maxDepth = 6
+2026-12-05 17:03:27,112 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@112] - zookeeper.pathStats.initialDelay = 5
+2026-12-05 17:03:27,112 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@113] - zookeeper.pathStats.delay = 5
+2026-12-05 17:03:27,112 [myid:1] - INFO  [main:o.a.z.s.u.RequestPathMetricsCollector@114] - zookeeper.pathStats.enabled = false
+2026-12-05 17:03:27,116 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1667] - The max bytes for all large requests are set to 104857600
+2026-12-05 17:03:27,116 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1681] - The large request threshold is set to -1
+2026-12-05 17:03:27,116 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@1636] - multiRead limits: maxOps=1000, maxResponseBytes=67108864
+2026-12-05 17:03:27,116 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@408] - Created server with tickTime 2000 ms minSessionTimeout 4000 ms maxSessionTimeout 40000 ms clientPortListenBacklog -1 dataLogdir /datalog/version-2 snapdir /data/version-2
+2026-12-05 17:03:27,480 [myid:1] - INFO  [main:o.e.j.s.Server@601] - jetty-12.1.12; built: 2026-08-03T22:37:55.389Z; git: 10dd3948f37767b84cc2c62358364f042e51dbbe; jvm 17.0.21.1+2
+2026-12-05 17:03:27,520 [myid:1] - INFO  [main:o.e.j.s.DefaultSessionIdManager@319] - Session workerName=node0
+2026-12-05 17:03:27,534 [myid:1] - INFO  [main:o.e.j.s.h.ContextHandler@939] - Started oeje10s.ServletContextHandler@1fc32e4f{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@2f67b837{STARTED}}
+2026-12-05 17:03:27,541 [myid:1] - INFO  [main:o.e.j.e.s.ServletContextHandler@1078] - Started oeje10s.ServletContextHandler@1fc32e4f{ROOT,/,b=null,a=AVAILABLE,h=oeje10s.SessionHandler@2f67b837{STARTED}}
+2026-12-05 17:03:27,556 [myid:1] - INFO  [main:o.e.j.s.AbstractConnector@332] - Started oejs.ServerConnector@38234a38{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2026-12-05 17:03:27,559 [myid:1] - INFO  [main:o.e.j.s.Server@658] - Started oejs.Server@602e0143{STARTING}[12.1.12,sto=0] @85ms
+2026-12-05 17:03:27,560 [myid:1] - INFO  [main:o.a.z.s.a.JettyAdminServer@219] - Started AdminServer on address 0.0.0.0, port 8080 and command URL /commands
+2026-12-05 17:03:27,569 [myid:1] - INFO  [main:o.a.z.s.ServerCnxnFactory@231] - Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+2026-12-05 17:03:27,571 [myid:1] - WARN  [main:o.a.z.s.ServerCnxnFactory@433] - maxCnxns is not configured, using default value 0.
+2026-12-05 17:03:27,579 [myid:1] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@652] - Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 32 worker threads, and 64 kB direct buffers.
+2026-12-05 17:03:27,581 [myid:1] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@660] - binding to port /0.0.0.0:2181
+2026-12-05 17:03:27,602 [myid:1] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-12-05 17:03:27,603 [myid:1] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-12-05 17:03:27,603 [myid:1] - INFO  [main:o.a.z.s.ZKDatabase@137] - zookeeper.snapshotSizeFactor = 0.33
+2026-12-05 17:03:27,603 [myid:1] - INFO  [main:o.a.z.s.ZKDatabase@157] - zookeeper.commitLogCount=500
+2026-12-05 17:03:27,611 [myid:1] - INFO  [main:o.a.z.s.p.SnapStream@61] - zookeeper.snapshot.compression.method = CHECKED
+2026-12-05 17:03:27,612 [myid:1] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@481] - Snapshotting: 0x0 to /data/version-2/snapshot.0
+2026-12-05 17:03:27,616 [myid:1] - INFO  [main:o.a.z.s.ZKDatabase@294] - Snapshot loaded in 13 ms, highest zxid is 0x0, digest is 1371985504
+2026-12-05 17:03:27,617 [myid:1] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@481] - Snapshotting: 0x0 to /data/version-2/snapshot.0
+2026-12-05 17:03:27,619 [myid:1] - INFO  [main:o.a.z.s.ZooKeeperServer@609] - Snapshot taken in 2 ms
+2026-12-05 17:03:27,632 [myid:] - INFO  [ProcessThread(sid:0 cport:2181)::o.a.z.s.PrepRequestProcessor@137] - PrepRequestProcessor (sid:0) started, reconfigEnabled=false
+2026-12-05 17:03:27,632 [myid:1] - INFO  [main:o.a.z.s.RequestThrottler@75] - zookeeper.request_throttler.shutdownTimeout = 10000 ms
+2026-12-05 17:03:27,658 [myid:1] - INFO  [main:o.a.z.s.ContainerManager@97] - Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=300000
+2026-12-05 17:03:46,989 [myid:] - INFO  [SyncThread:0:o.a.z.s.p.FileTxnLog@290] - Creating new log file: log.1
+2026-12-05 17:03:47,356 [myid:] - INFO  [NIOWorkerThread-5:o.a.z.s.NIOServerCnxn@342] - Unable to read additional data from client, it probably closed the socket: address = /127.0.0.1:50818, session = 0x10003c6c3fe0000
+2026-12-05 17:03:48,215 [myid:] - INFO  [NIOWorkerThread-10:o.a.z.s.NIOServerCnxn@342] - Unable to read additional data from client, it probably closed the socket: address = /127.0.0.1:50822, session = 0x10003c6c3fe0001
+2026-12-05 17:03:49,106 [myid:] - INFO  [NIOWorkerThread-15:o.a.z.s.NIOServerCnxn@342] - Unable to read additional data from client, it probably closed the socket: address = /127.0.0.1:50834, session = 0x10003c6c3fe0002
+2026-12-05 17:03:49,960 [myid:] - INFO  [NIOWorkerThread-20:o.a.z.s.NIOServerCnxn@342] - Unable to read additional data from client, it probably closed the socket: address = /127.0.0.1:50844, session = 0x10003c6c3fe0003

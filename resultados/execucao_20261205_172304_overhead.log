@@ -1,0 +1,7 @@
+== 2026-12-05 17:23:04 | Etapa: overhead | Imagens: nginx httpd redis postgres mysql mariadb memcached mongo caddy traefik registry influxdb tomcat zookeeper cassandra rabbitmq wordpress node python | Treino: 60s | Log: resultados/execucao_20261205_172304_overhead.log
+---- Overhead de execução
+  redis    rep=1  sem       SET,111919.42 GET,94428.70 
+  redis    rep=1  estatico  SET,157853.20 GET,160384.92 
+  redis    rep=1  dinamico  SET,158856.25 GET,148148.14 
+  redis    rep=1  padrao    SET,154202.00 GET,148809.53 
+== 2026-12-05 17:24:29 | Concluído. Log: resultados/execucao_20261205_172304_overhead.log

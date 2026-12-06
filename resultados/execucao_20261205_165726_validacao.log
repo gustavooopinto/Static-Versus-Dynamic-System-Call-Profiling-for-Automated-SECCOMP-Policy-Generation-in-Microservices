@@ -1,0 +1,22 @@
+== 2026-12-05 16:57:26 | Etapa: validacao | Imagens: nginx httpd redis postgres mysql mariadb memcached mongo caddy traefik registry influxdb tomcat zookeeper cassandra rabbitmq wordpress node python | Treino: 60s | Log: resultados/execucao_20261205_165726_validacao.log
+---- Validação com a carga de teste
+  nginx      padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  httpd      padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  redis      padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  postgres   padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  mysql      padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  mariadb    padrao    arranque=running  teste=0   final=running  eperm=3   -> OK
+  memcached  padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  mongo      padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  caddy      padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  traefik    padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  registry   padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  influxdb   padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  tomcat     padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  zookeeper  padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  cassandra  padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  rabbitmq   padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  wordpress  padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  node       padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+  python     padrao    arranque=running  teste=0   final=running  eperm=0   -> OK
+== 2026-12-05 17:07:23 | Concluído. Log: resultados/execucao_20261205_165726_validacao.log

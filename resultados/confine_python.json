@@ -1,0 +1,1 @@
+{ "python": {"enable": "true", "image-name": "python", "image-url": "lc/python-app:1"} }

@@ -1,0 +1,1 @@
+{ "mongo": {"enable": "true", "image-name": "mongo", "image-url": "mongo:fixa"} }

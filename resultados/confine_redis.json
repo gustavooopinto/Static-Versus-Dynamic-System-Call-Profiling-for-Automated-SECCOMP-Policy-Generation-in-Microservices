@@ -1,0 +1,1 @@
+{ "redis": {"enable": "true", "image-name": "redis", "image-url": "redis:fixa"} }

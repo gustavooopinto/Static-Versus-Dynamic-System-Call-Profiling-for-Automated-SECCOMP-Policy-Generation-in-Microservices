@@ -1,0 +1,56 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: httpd<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 4
+Container: httpd extracted psList with 67 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 4
+Container: httpd extracted psList with 67 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 4
+Container: httpd extracted psList with 67 elements
+Container: httpd PS List: {'/usr/local/apache2/modules/mod_authz_groupfile.so', '/usr/lib/x86_64-linux-gnu/libpam.so.0.85.1', '/usr/lib/x86_64-linux-gnu/libgcc_s.so.1', 'rm', '/usr/lib/x86_64-linux-gnu/libapr-1.so.0.7.5', '/usr/lib/x86_64-linux-gnu/libcap.so.2.66', '/usr/local/apache2/modules/mod_reqtimeout.so', '/usr/local/apache2/modules/mod_auth_basic.so', '/usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5', '/usr/lib/x86_64-linux-gnu/libc.so.6', 'httpd', '/usr/local/apache2/modules/mod_headers.so', '/usr/libexec/sudo/libsudo_util.so.0.0.0', '/bin/sh', '/usr/local/apache2/modules/mod_authn_core.so', '/usr/lib/python3.12/lib-dynload/_json.cpython-312-x86_64-linux-gnu.so', '/usr/local/apache2/modules/mod_version.so', '/usr/local/apache2/modules/mod_mpm_event.so', '/usr/lib/x86_64-linux-gnu/libpam_misc.so.0.82.1', '/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2', '/usr/lib/x86_64-linux-gnu/libz.so.1.3', '/usr/lib/x86_64-linux-gnu/security/pam_systemd.so', '/usr/local/apache2/modules/mod_authz_user.so', '/usr/local/apache2/modules/mod_authn_file.so', '/usr/local/apache2/modules/mod_setenvif.so', '/usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1', '/usr/local/apache2/bin/httpd', '/usr/lib/x86_64-linux-gnu/libselinux.so.1', '/usr/bin/python3.12', '/usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0', '/usr/libexec/sudo/sudoers.so', '/usr/local/apache2/modules/mod_alias.so', '/usr/lib/x86_64-linux-gnu/security/pam_permit.so', '/usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.14.0', '/usr/lib/x86_64-linux-gnu/libaprutil-1.so.0.6.3', '/usr/lib/x86_64-linux-gnu/security/pam_limits.so', '/usr/local/apache2/modules/mod_filter.so', '/usr/local/apache2/modules/mod_env.so', '/usr/local/apache2/modules/mod_access_compat.so', '/usr/lib/python3.12/lib-dynload/_lzma.cpython-312-x86_64-linux-gnu.so', '/usr/lib/x86_64-linux-gnu/libm.so.6', '/usr/local/apache2/modules/mod_authz_host.so', '/usr/lib/x86_64-linux-gnu/libssl.so.3', '/usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.1', '/usr/lib/x86_64-linux-gnu/security/pam_unix.so', '/usr/lib/x86_64-linux-gnu/security/pam_env.so', '/usr/local/apache2/modules/mod_status.so', '/usr/lib/x86_64-linux-gnu/libnss_systemd.so.2', '/usr/lib/python3.12/lib-dynload/_bz2.cpython-312-x86_64-linux-gnu.so', '/usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.11.2', '/usr/lib/x86_64-linux-gnu/libcrypt.so.1.1.0', '/usr/lib/x86_64-linux-gnu/security/pam_deny.so', '/usr/local/apache2/modules/mod_log_config.so', '/usr/lib/x86_64-linux-gnu/security/pam_cap.so', '/usr/bin/sudo', '/usr/local/apache2/modules/mod_authz_core.so', '/usr/lib/x86_64-linux-gnu/libcap-ng.so.0.0.0', '/usr/local/apache2/modules/mod_unixd.so', '/usr/lib/x86_64-linux-gnu/libcrypto.so.3', '/usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0', '/usr/lib/x86_64-linux-gnu/libbz2.so.1.0.4', '/usr/local/apache2/modules/mod_mime.so', '/usr/local/apache2/modules/mod_dir.so', '[vdso]', '/usr/local/apache2/modules/mod_autoindex.so', '/usr/lib/x86_64-linux-gnu/security/pam_umask.so', '/usr/lib/x86_64-linux-gnu/libaudit.so.1.0.0'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: httpd Num of filtered syscalls (original): 139
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//httpd.seccomp.json
+************************************************************************************
+Finished validation. Container for image: httpd was hardened SUCCESSFULLY!
+************************************************************************************
+///////////////////////////////////////////////////////////////////////////////////////
+----->Finished extracting system calls for httpd, sleeping for 5 seconds<-----
+///////////////////////////////////////////////////////////////////////////////////////
+---------------------------------------------------------------------------------------
+

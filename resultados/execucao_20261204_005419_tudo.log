@@ -1,0 +1,15 @@
+== 2026-12-04 00:54:19 | Etapa: tudo | Imagens: nginx httpd redis postgres mysql mariadb memcached mongo caddy traefik registry influxdb tomcat zookeeper cassandra rabbitmq wordpress node python | Treino: 60s | Log: resultados/execucao_20261204_005419_tudo.log
+---- A limpar a cache do Confine (confine/output/)
+---- [estático] nginx (nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3)
+Container Name: nginx Num of filtered syscalls (original): 146
+---- [estático] httpd (httpd@sha256:eef26a140e2817b6d9fa9b9eba883eb79b5a40032ca988503c8f7e40f90d0959)
+Container Name: httpd Num of filtered syscalls (original): 129
+---- [estático] redis (redis@sha256:56a1737794e36c3ebe8a4544a8ab421af3ab1a6488fb2238aec228c404933fed)
+Container Name: redis Num of filtered syscalls (original): 105
+---- [estático] postgres (postgres@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e)
+Container Name: postgres Num of filtered syscalls (original): 95
+---- [estático] mysql (mysql@sha256:144d9b5b956be348519c6f034d80eb62757c737a5b8991fb4e49bb941b28939d)
+Container Name: mysql Num of filtered syscalls (original): 103
+---- [estático] mariadb (mariadb@sha256:396c449ce655b679f6abca2ecbcf7c2dfe1df233b3f22d83f2db17d5fcd1006c)
+Container Name: mariadb Num of filtered syscalls (original): 96
+---- [estático] memcached (memcached@sha256:6b0fd5e4e0d5cce66bb9262363324e35fa3873866aa6f6f8f31acb4a10934923)

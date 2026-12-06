@@ -1,0 +1,35 @@
+CVE-2015-8539;add_key, keyctl;Gain privileges, Denial Of Service;True;1;node
+CVE-2014-5207;mount;Gain privileges, Denial Of Service;True;1;node
+CVE-2014-5206;mount;Bypass a restriction or similar;True;1;node
+CVE-2008-2931;mount;Gain privileges, Denial Of Service;True;1;node
+CVE-2013-4205;unshare;Denial Of Service;True;1;node
+CVE-2019-13272;ptrace;set();True;1;node
+CVE-2017-7472;request_key, add_key, keyctl;Denial Of Service;True;1;node
+CVE-2013-0871;ptrace;Gain privileges;True;1;node
+CVE-2011-1090;lremovexattr, lsetxattr, removexattr, fsetxattr, fremovexattr, setxattr;Denial Of Service;False;1;node
+CVE-2012-6549;name_to_handle_at;Obtain Information;True;1;node
+CVE-2010-0415;move_pages;Denial Of Service;True;1;node
+CVE-2017-14140;move_pages;Obtain Information;True;1;node
+CVE-2017-6001;perf_event_open;Gain privileges;True;1;node
+CVE-2011-1182;rt_sigqueueinfo, rt_tgsigqueueinfo;set();False;1;node
+CVE-2010-4083;semctl;Obtain Information;False;1;node
+CVE-2012-1097;ptrace;Denial Of Service;True;1;node
+CVE-2009-1527;ptrace;Gain privileges;True;1;node
+CVE-2014-9870;ptrace;Gain privileges;True;1;node
+CVE-2010-3066;io_submit;Denial Of Service;False;1;node
+CVE-2010-4072;shmctl;Obtain Information;False;1;node
+CVE-2009-0859;shmctl;Denial Of Service;False;1;node
+CVE-2017-15274;add_key, keyctl;Denial Of Service;True;1;node
+CVE-2016-0728;request_key, add_key, keyctl;Gain privileges, Denial Of Service, Overflow;True;1;node
+CVE-2016-7911;ioprio_get;Gain privileges, Denial Of Service;False;1;node
+CVE-2017-11176;mq_notify;Denial Of Service;False;1;node
+CVE-2018-10675;get_mempolicy;Denial Of Service;True;1;node
+CVE-2010-3877;open_by_handle_at;Obtain Information;True;1;node
+CVE-2017-12192;keyctl;Denial Of Service;True;1;node
+CVE-2016-9604;keyctl;Bypass a restriction or similar;True;1;node
+CVE-2009-3624;keyctl;Gain privileges, Denial Of Service;True;1;node
+CVE-2015-7550;keyctl;Denial Of Service;True;1;node
+CVE-2014-9903;sched_getattr;Obtain Information;False;1;node
+CVE-2018-13053;clock_nanosleep;Overflow;False;1;node
+CVE-2013-1858;unshare;Gain privileges;True;1;node
+CVE-2014-8133;set_thread_area;Bypass a restriction or similar;False;1;node

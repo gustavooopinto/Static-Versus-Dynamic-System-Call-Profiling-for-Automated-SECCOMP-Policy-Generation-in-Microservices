@@ -1,0 +1,1 @@
+{ "node": {"enable": "true", "image-name": "node", "image-url": "lc/node-app:1"} }

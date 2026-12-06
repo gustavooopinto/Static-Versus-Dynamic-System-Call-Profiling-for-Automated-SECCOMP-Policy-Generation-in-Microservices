@@ -1,0 +1,74 @@
+2026-12-05 13:56:33+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:10.5.29+maria~ubu2004 started.
+2026-12-05 13:56:33+00:00 [Note] [Entrypoint]: Switching to dedicated user 'mysql'
+2026-12-05 13:56:33+00:00 [Note] [Entrypoint]: Entrypoint script for MariaDB Server 1:10.5.29+maria~ubu2004 started.
+2026-12-05 13:56:33+00:00 [Note] [Entrypoint]: Initializing database files
+2026-12-05 13:56:35+00:00 [Note] [Entrypoint]: Database files initialized
+2026-12-05 13:56:35+00:00 [Note] [Entrypoint]: Starting temporary server
+2026-12-05 13:56:35+00:00 [Note] [Entrypoint]: Waiting for server startup
+2026-12-05 13:56:35 0 [Note] Starting MariaDB 10.5.29-MariaDB-ubu2004 source revision c461188ca6ad6ec3a54201eb87ebd75797d296df server_uid JPTegO+B0+6SFvzQhLDS5BNSp2w= as process 113
+2026-12-05 13:56:35 0 [Note] InnoDB: Uses event mutexes
+2026-12-05 13:56:35 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2026-12-05 13:56:35 0 [Note] InnoDB: Number of pools: 1
+2026-12-05 13:56:35 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2026-12-05 13:56:35 0 [Note] mysqld: O_TMPFILE is not supported on /tmp (disabling future attempts)
+2026-12-05 13:56:35 0 [Note] InnoDB: Using Linux native AIO
+2026-12-05 13:56:35 0 [Note] InnoDB: Initializing buffer pool, total size = 134217728, chunk size = 134217728
+2026-12-05 13:56:35 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-05 13:56:35 0 [Note] InnoDB: 128 rollback segments are active.
+2026-12-05 13:56:35 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-05 13:56:35 0 [Note] InnoDB: Setting file './ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-05 13:56:35 0 [Note] InnoDB: File './ibtmp1' size is now 12 MB.
+2026-12-05 13:56:35 0 [Note] InnoDB: 10.5.29 started; log sequence number 45079; transaction id 20
+2026-12-05 13:56:35 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-05 13:56:35 0 [Note] Reading of all Master_info entries succeeded
+2026-12-05 13:56:35 0 [Note] Added new Master_info '' to hash table
+2026-12-05 13:56:35 0 [Note] mysqld: ready for connections.
+Version: '10.5.29-MariaDB-ubu2004'  socket: '/run/mysqld/mysqld.sock'  port: 0  mariadb.org binary distribution
+2026-12-05 13:56:36+00:00 [Note] [Entrypoint]: Temporary server started.
+2026-12-05 13:56:37+00:00 [Note] [Entrypoint]: Securing system users (equivalent to running mysql_secure_installation)
+
+2026-12-05 13:56:37+00:00 [Note] [Entrypoint]: Stopping temporary server
+2026-12-05 13:56:37 0 [Note] mysqld (initiated by: unknown): Normal shutdown
+2026-12-05 13:56:37 0 [Note] InnoDB: FTS optimize thread exiting.
+2026-12-05 13:56:37 0 [Note] InnoDB: Starting shutdown...
+2026-12-05 13:56:37 0 [Note] InnoDB: Dumping buffer pool(s) to /var/lib/mysql/ib_buffer_pool
+2026-12-05 13:56:37 0 [Note] InnoDB: Buffer pool(s) dump completed at 261205 13:56:37
+2026-12-05 13:56:38 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-05 13:56:38 0 [Note] InnoDB: Shutdown completed; log sequence number 45091; transaction id 21
+2026-12-05 13:56:38 0 [Note] Event Scheduler: Purging the queue. 0 events
+2026-12-05 13:56:38 0 [Note] mysqld: Shutdown complete
+2026-12-05 13:56:38+00:00 [Note] [Entrypoint]: Temporary server stopped
+
+2026-12-05 13:56:38+00:00 [Note] [Entrypoint]: MariaDB init process done. Ready for start up.
+
+2026-12-05 13:56:38 0 [Note] Starting MariaDB 10.5.29-MariaDB-ubu2004 source revision c461188ca6ad6ec3a54201eb87ebd75797d296df server_uid JPTegO+B0+6SFvzQhLDS5BNSp2w= as process 1
+2026-12-05 13:56:38 0 [Note] InnoDB: Uses event mutexes
+2026-12-05 13:56:38 0 [Note] InnoDB: Compressed tables use zlib 1.2.11
+2026-12-05 13:56:38 0 [Note] InnoDB: Number of pools: 1
+2026-12-05 13:56:38 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+2026-12-05 13:56:38 0 [Note] mysqld: O_TMPFILE is not supported on /tmp (disabling future attempts)
+2026-12-05 13:56:38 0 [Note] InnoDB: Using Linux native AIO
+2026-12-05 13:56:38 0 [Note] InnoDB: Initializing buffer pool, total size = 134217728, chunk size = 134217728
+2026-12-05 13:56:38 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-05 13:56:38 0 [Note] InnoDB: 128 rollback segments are active.
+2026-12-05 13:56:38 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-05 13:56:38 0 [Note] InnoDB: Setting file './ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-05 13:56:38 0 [Note] InnoDB: File './ibtmp1' size is now 12 MB.
+2026-12-05 13:56:38 0 [Note] InnoDB: 10.5.29 started; log sequence number 45091; transaction id 20
+2026-12-05 13:56:38 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-05 13:56:38 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+2026-12-05 13:56:38 0 [Note] InnoDB: Buffer pool(s) load completed at 261205 13:56:38
+2026-12-05 13:56:38 0 [Note] Server socket created on IP: '::'.
+2026-12-05 13:56:38 0 [Note] Reading of all Master_info entries succeeded
+2026-12-05 13:56:38 0 [Note] Added new Master_info '' to hash table
+2026-12-05 13:56:38 0 [Note] mysqld: ready for connections.
+Version: '10.5.29-MariaDB-ubu2004'  socket: '/run/mysqld/mysqld.sock'  port: 3306  mariadb.org binary distribution
+2026-12-05 13:57:32 0 [Note] mysqld (initiated by: unknown): Normal shutdown
+2026-12-05 13:57:32 0 [Note] InnoDB: FTS optimize thread exiting.
+2026-12-05 13:57:32 0 [Note] InnoDB: Starting shutdown...
+2026-12-05 13:57:32 0 [Note] InnoDB: Dumping buffer pool(s) to /var/lib/mysql/ib_buffer_pool
+2026-12-05 13:57:32 0 [Note] InnoDB: Buffer pool(s) dump completed at 261205 13:57:32
+2026-12-05 13:57:32 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-05 13:57:32 0 [Note] InnoDB: Shutdown completed; log sequence number 45103; transaction id 21
+2026-12-05 13:57:32 0 [Note] Event Scheduler: Purging the queue. 0 events
+2026-12-05 13:57:32 0 [Note] mysqld: Shutdown complete

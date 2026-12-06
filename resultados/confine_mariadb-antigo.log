@@ -1,0 +1,75 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: mariadb-antigo<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 22
+Container: mariadb-antigo extracted psList with 44 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 22
+Container: mariadb-antigo extracted psList with 44 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 22
+Container: mariadb-antigo extracted psList with 44 elements
+Container: mariadb-antigo PS List: {'pwgen', '/usr/lib/x86_64-linux-gnu/librt-2.31.so', '/usr/lib/x86_64-linux-gnu/libc-2.31.so', 'find', '/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.28', 'sed', '/usr/lib/x86_64-linux-gnu/libm-2.31.so', '/usr/sbin/mariadbd', '/bin/sh', 'dirname', '/usr/lib/x86_64-linux-gnu/liblz4.so.1.9.2', '/usr/lib/x86_64-linux-gnu/libaio.so.1.0.1', '/usr/lib/x86_64-linux-gnu/libgpg-error.so.0.28.0', 'mysqld', 'awk', 'uname', '/usr/lib/x86_64-linux-gnu/libpcre2-8.so.0.9.0', 'ls', 'sleep', 'gosu', 'mkdir', '/usr/lib/x86_64-linux-gnu/libz.so.1.2.11', '/usr/lib/x86_64-linux-gnu/libcrypto.so.1.1', '/usr/local/bin/docker-entrypoint.sh', '/usr/lib/x86_64-linux-gnu/libgcrypt.so.20.2.5', '/bin/bash', '/usr/lib/x86_64-linux-gnu/liblzma.so.5.2.4', 'mysql_tzinfo_to_sql', '/usr/lib/x86_64-linux-gnu/libsystemd.so.0.28.0', '[vdso]', '/usr/local/bin/gosu', '/usr/lib/x86_64-linux-gnu/libpthread-2.31.so', '/usr/lib/x86_64-linux-gnu/libnss_files-2.31.so', 'date', 'id', 'cat', '/usr/bin/my_print_defaults', '/usr/sbin/mysqld', '/usr/lib/x86_64-linux-gnu/libcrypt.so.1.1.0', '/usr/lib/x86_64-linux-gnu/libssl.so.1.1', '/usr/lib/x86_64-linux-gnu/libdl-2.31.so', '/usr/lib/x86_64-linux-gnu/ld-2.31.so', '/usr/lib/x86_64-linux-gnu/libgcc_s.so.1', 'mysql'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: mariadb-antigo Num of filtered syscalls (original): 131
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//mariadb-antigo.seccomp.json
+Error running docker: docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: unable to setup user: reopen fsmount:fscontext:proc/self/setgroups: check safety of /proc/thread-self/fd/3 magiclink: get root mount id: statx(STATX_MNT_ID_...) fsmount:fscontext:proc/: could not get mount id: operation not permitted
+
+Run 'docker run --help' for more information
+
+Tried hardening container: mariadb-antigo returned: -9:The hardened container does not run at all. The generated SECCOMP profile has a problem
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 1
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: mariadb-antigo Num of filtered syscalls (original): 131
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//mariadb-antigo.seccomp.json
+Error running docker: docker: Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: unable to setup user: reopen fsmount:fscontext:proc/self/setgroups: check safety of /proc/thread-self/fd/3 magiclink: get root mount id: statx(STATX_MNT_ID_...) fsmount:fscontext:proc/: could not get mount id: operation not permitted
+
+Run 'docker run --help' for more information
+
+Tried hardening container: mariadb-antigo returned: -9:The hardened container does not run at all. The generated SECCOMP profile has a problem

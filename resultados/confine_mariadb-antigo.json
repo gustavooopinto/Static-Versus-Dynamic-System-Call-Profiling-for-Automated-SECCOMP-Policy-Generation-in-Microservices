@@ -1,0 +1,1 @@
+{ "mariadb-antigo": {"enable": "true", "image-name": "mariadb-antigo", "image-url": "mariadb-antigo:fixa", "options": "--env=MYSQL_ROOT_PASSWORD=teste"} }

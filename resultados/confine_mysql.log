@@ -1,0 +1,59 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: mysql<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 17
+ps options isn't available
+Container: mysql extracted psList with 17 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 17
+ps options isn't available
+Container: mysql extracted psList with 17 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 17
+ps options isn't available
+Container: mysql extracted psList with 17 elements
+Container: mysql PS List: {'/usr/bin/coreutils', '/usr/sbin/bash', 'bash', 'mysqld', '/usr/local/bin/bash', 'find', 'awk', '/usr/sbin/mysqld', 'mysqladmin', 'mysql', '/usr/local/bin/gosu', 'gosu', '/usr/bin/bash', '/usr/local/sbin/bash', 'mysql_tzinfo_to_sql', '/usr/local/bin/docker-entrypoint.sh', 'sed'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: mysql Num of filtered syscalls (original): 110
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//mysql.seccomp.json
+************************************************************************************
+Finished validation. Container for image: mysql was hardened SUCCESSFULLY!
+************************************************************************************
+///////////////////////////////////////////////////////////////////////////////////////
+----->Finished extracting system calls for mysql, sleeping for 5 seconds<-----
+///////////////////////////////////////////////////////////////////////////////////////
+---------------------------------------------------------------------------------------
+

@@ -1,0 +1,1 @@
+{ "cassandra": {"enable": "true", "image-name": "cassandra", "image-url": "cassandra:fixa", "options": "--env-file=/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/scripts/cargas/cassandra.env"} }

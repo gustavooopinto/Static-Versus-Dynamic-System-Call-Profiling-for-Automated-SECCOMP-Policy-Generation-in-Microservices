@@ -1,0 +1,1 @@
+{ "registry": {"enable": "true", "image-name": "registry", "image-url": "registry:fixa"} }

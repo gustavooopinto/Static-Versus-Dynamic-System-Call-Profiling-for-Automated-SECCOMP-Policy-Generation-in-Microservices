@@ -1,0 +1,17 @@
+node:fs:2442
+  binding.unlink(getValidatedPath(path));
+          ^
+
+Error: EPERM: operation not permitted, unlink '/tmp/f-1-1796487883949-0.1760012008435029'
+    at Object.unlinkSync (node:fs:2442:11)
+    at Server.<anonymous> (/app/app.js:47:8)
+    at Server.emit (node:events:514:20)
+    at parserOnIncoming (node:internal/http/server:1464:12)
+    at HTTPParser.parserOnHeadersComplete (node:internal/http/common:125:17) {
+  errno: -1,
+  code: 'EPERM',
+  syscall: 'unlink',
+  path: '/tmp/f-1-1796487883949-0.1760012008435029'
+}
+
+Node.js v26.14.0

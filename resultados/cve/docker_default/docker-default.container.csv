@@ -1,0 +1,20 @@
+CVE-2015-8539;add_key, keyctl;Gain privileges, Denial Of Service;True;1;docker-default
+CVE-2014-5207;mount;Gain privileges, Denial Of Service;True;1;docker-default
+CVE-2014-5206;mount;Bypass a restriction or similar;True;1;docker-default
+CVE-2008-2931;mount;Gain privileges, Denial Of Service;True;1;docker-default
+CVE-2013-4205;unshare;Denial Of Service;True;1;docker-default
+CVE-2017-7472;add_key, request_key, keyctl;Denial Of Service;True;1;docker-default
+CVE-2014-7970;pivot_root;Denial Of Service;True;1;docker-default
+CVE-2010-0415;move_pages;Denial Of Service;True;1;docker-default
+CVE-2017-14140;move_pages;Obtain Information;True;1;docker-default
+CVE-2008-2372;io_uring_register, move_pages;Denial Of Service;False;1;docker-default
+CVE-2017-6001;perf_event_open;Gain privileges;True;1;docker-default
+CVE-2017-15274;add_key, keyctl;Denial Of Service;True;1;docker-default
+CVE-2016-0728;add_key, request_key, keyctl;Overflow, Gain privileges, Denial Of Service;True;1;docker-default
+CVE-2018-10675;get_mempolicy;Denial Of Service;True;1;docker-default
+CVE-2010-3877;open_by_handle_at;Obtain Information;True;1;docker-default
+CVE-2017-12192;keyctl;Denial Of Service;True;1;docker-default
+CVE-2016-9604;keyctl;Bypass a restriction or similar;True;1;docker-default
+CVE-2009-3624;keyctl;Gain privileges, Denial Of Service;True;1;docker-default
+CVE-2015-7550;keyctl;Denial Of Service;True;1;docker-default
+CVE-2013-1858;unshare;Gain privileges;True;1;docker-default

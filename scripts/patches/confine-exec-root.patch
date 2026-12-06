@@ -1,0 +1,43 @@
+diff --git a/container.py b/container.py
+index 998ac4f..8cfb3cb 100755
+--- a/container.py
++++ b/container.py
+@@ -432,9 +432,9 @@ class Container():
+         pidToUserDict, pidToCmdDict = self.extractDetailsFromPidList(psList)
+         self.logger.debug("pidToUserDict: %s", str(pidToUserDict))
+         #TODO Extract list of dependent libraries per process
+-        cmd = "sudo docker {} exec -it {} cat /proc/{}/maps"
+-        cmdWithUser = "sudo docker {} exec -it {} runuser -l {} -c 'cat /proc/{}/maps'"
+-        cmdWithUserWithSh = "sudo docker {} exec -it {} su -s \"/bin/sh\" -c \"cat /proc/{}/maps\" {}"
++        cmd = "sudo docker {} exec -u root -it {} cat /proc/{}/maps"
++        cmdWithUser = "sudo docker {} exec -u root -it {} runuser -l {} -c 'cat /proc/{}/maps'"
++        cmdWithUserWithSh = "sudo docker {} exec -u root -it {} su -s \"/bin/sh\" -c \"cat /proc/{}/maps\" {}"
+         getPidOnHostCmd = "sudo ps -aux | grep {}"
+         cmdOnHost = "sudo cat /proc/{}/maps"
+         for pid in psList:
+@@ -511,14 +511,14 @@ class Container():
+             return False
+         if ( self.checkOs() == "debian" ):
+             self.logger.debug("Running apt-get update on container")
+-            cmd = "sudo docker {} exec -it {} apt-get update"
++            cmd = "sudo docker {} exec -u root -it {} apt-get update"
+             cmd = cmd.format(self.remote, self.containerId)
+             returncode, out, err = util.runCommand(cmd)
+             if ( returncode != 0 ):
+                 self.logger.debug("Error running apt-get update on docker: %s", err)
+                 return False
+             self.logger.debug("Running apt install -y %s", packageName)
+-            cmd = "sudo docker {} exec -it {} apt install -y {}"
++            cmd = "sudo docker {} exec -u root -it {} apt install -y {}"
+             cmd = cmd.format(self.remote, self.containerId, packageName)
+             returncode, out, err = util.runCommand(cmd)
+             if ( returncode != 0 ):
+@@ -613,7 +613,7 @@ class Container():
+         for line in outLines[1:]:
+             splittedLine = line.split()
+             if ( userIndex < len(splittedLine) and pidIndex < len(splittedLine)):
+-                cmd = "sudo docker {} exec -it {} runuser -l {} -c 'ls -l /proc/{}/exe'"
++                cmd = "sudo docker {} exec -u root -it {} runuser -l {} -c 'ls -l /proc/{}/exe'"
+                 cmd = cmd.format(self.remote, self.containerId, splittedLine[userIndex].strip(), splittedLine[pidIndex].strip())
+                 self.logger.debug("Running command: %s", cmd)
+                 returncode, out, err = util.runCommand(cmd)

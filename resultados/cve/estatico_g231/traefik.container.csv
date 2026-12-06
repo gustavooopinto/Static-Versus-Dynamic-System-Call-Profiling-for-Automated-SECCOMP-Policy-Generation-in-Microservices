@@ -1,0 +1,21 @@
+CVE-2015-8539;add_key, keyctl;Gain privileges, Denial Of Service;True;1;traefik
+CVE-2017-7472;request_key, add_key, keyctl;Denial Of Service;True;1;traefik
+CVE-2011-1090;fremovexattr, removexattr, lsetxattr, setxattr, lremovexattr, fsetxattr;Denial Of Service;False;1;traefik
+CVE-2012-6549;name_to_handle_at;Obtain Information;True;1;traefik
+CVE-2010-0415;move_pages;Denial Of Service;True;1;traefik
+CVE-2017-14140;move_pages;Obtain Information;True;1;traefik
+CVE-2017-6001;perf_event_open;Gain privileges;True;1;traefik
+CVE-2010-3066;io_submit;Denial Of Service;False;1;traefik
+CVE-2017-15274;add_key, keyctl;Denial Of Service;True;1;traefik
+CVE-2016-0728;request_key, add_key, keyctl;Gain privileges, Denial Of Service, Overflow;True;1;traefik
+CVE-2016-7911;ioprio_get;Gain privileges, Denial Of Service;False;1;traefik
+CVE-2017-11176;mq_notify;Denial Of Service;False;1;traefik
+CVE-2018-10675;get_mempolicy;Denial Of Service;True;1;traefik
+CVE-2010-3877;open_by_handle_at;Obtain Information;True;1;traefik
+CVE-2017-12192;keyctl;Denial Of Service;True;1;traefik
+CVE-2016-9604;keyctl;Bypass a restriction or similar;True;1;traefik
+CVE-2009-3624;keyctl;Gain privileges, Denial Of Service;True;1;traefik
+CVE-2015-7550;keyctl;Denial Of Service;True;1;traefik
+CVE-2014-9903;sched_getattr;Obtain Information;False;1;traefik
+CVE-2018-13053;clock_nanosleep;Overflow;False;1;traefik
+CVE-2014-8133;set_thread_area;Bypass a restriction or similar;False;1;traefik

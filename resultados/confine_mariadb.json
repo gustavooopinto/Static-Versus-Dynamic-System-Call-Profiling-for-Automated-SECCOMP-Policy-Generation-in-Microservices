@@ -1,0 +1,1 @@
+{ "mariadb": {"enable": "true", "image-name": "mariadb", "image-url": "mariadb:fixa", "options": "--env=MARIADB_ROOT_PASSWORD=teste"} }

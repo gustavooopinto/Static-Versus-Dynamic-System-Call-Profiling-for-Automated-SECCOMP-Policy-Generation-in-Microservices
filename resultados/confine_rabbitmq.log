@@ -1,0 +1,56 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: rabbitmq<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 29
+Container: rabbitmq extracted psList with 42 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 29
+Container: rabbitmq extracted psList with 42 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 29
+Container: rabbitmq extracted psList with 42 elements
+Container: rabbitmq PS List: {'/opt/erlang/bin/bash', '/usr/lib/x86_64-linux-gnu/libm.so.6', '/usr/bin/bash', '/usr/lib/x86_64-linux-gnu/libc.so.6', 'sh', '/usr/bin/dash', '/opt/erlang/lib/erlang/erts-17.1.2/bin/erlexec', '/usr/local/bin/bash', 'erl', '/usr/bin/df', '/opt/rabbitmq/sbin/rabbitmq-server', '/opt/openssl/lib/ossl-modules/legacy.so', '/opt/erlang/lib/erlang/erts-17.1.2/bin/epmd', '/usr/sbin/gosu', '/usr/lib/x86_64-linux-gnu/libtinfo.so.6.6', '/usr/sbin/bash', '/usr/local/bin/docker-entrypoint.sh', '/bin/sh', 'hostname', '/opt/erlang/lib/erlang/lib/crypto-5.10.1/priv/lib/crypto_callback.so', '/opt/erlang/bin/erl', 'find', '/opt/erlang/lib/erlang/erts-17.1.2/bin/inet_gethost', '/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35', '/usr/local/sbin/bash', '/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2', '/usr/lib/x86_64-linux-gnu/libgcc_s.so.1', 'gosu', 'id', '/opt/rabbitmq/sbin/erl', '/opt/openssl/lib/libcrypto.so.3', '/opt/rabbitmq/sbin/bash', 'getconf', '/opt/erlang/lib/erlang/erts-17.1.2/bin/beam.smp', '/usr/bin/env', '/opt/openssl/bin/bash', '/opt/erlang/lib/erlang/lib/crypto-5.10.1/priv/lib/crypto.so', 'dirname', '/opt/erlang/lib/erlang/erts-17.1.2/bin/erl_child_setup', 'erl_child_setup', 'bash', '[vdso]'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: rabbitmq Num of filtered syscalls (original): 113
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//rabbitmq.seccomp.json
+************************************************************************************
+Finished validation. Container for image: rabbitmq was hardened SUCCESSFULLY!
+************************************************************************************
+///////////////////////////////////////////////////////////////////////////////////////
+----->Finished extracting system calls for rabbitmq, sleeping for 5 seconds<-----
+///////////////////////////////////////////////////////////////////////////////////////
+---------------------------------------------------------------------------------------
+

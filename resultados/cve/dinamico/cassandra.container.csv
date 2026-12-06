@@ -1,0 +1,28 @@
+CVE-2013-4205;unshare;Denial Of Service;True;1;cassandra
+CVE-2019-9857;inotify_add_watch;Denial Of Service;False;1;cassandra
+CVE-2010-4250;inotify_init1;Denial Of Service;False;1;cassandra
+CVE-2019-13272;ptrace;set();True;1;cassandra
+CVE-2013-0871;ptrace;Gain privileges;True;1;cassandra
+CVE-2009-1961;splice;Denial Of Service;False;1;cassandra
+CVE-2011-1090;fremovexattr, lremovexattr, fsetxattr, lsetxattr, removexattr, setxattr;Denial Of Service;False;1;cassandra
+CVE-2012-6549;name_to_handle_at;Obtain Information;True;1;cassandra
+CVE-2017-6001;perf_event_open;Gain privileges;True;1;cassandra
+CVE-2011-1182;rt_sigqueueinfo, rt_tgsigqueueinfo;set();False;1;cassandra
+CVE-2010-4083;semctl;Obtain Information;False;1;cassandra
+CVE-2012-1097;ptrace;Denial Of Service;True;1;cassandra
+CVE-2009-1527;ptrace;Gain privileges;True;1;cassandra
+CVE-2014-9870;ptrace;Gain privileges;True;1;cassandra
+CVE-2010-3066;io_submit;Denial Of Service;False;1;cassandra
+CVE-2010-4072;shmctl;Obtain Information;False;1;cassandra
+CVE-2009-0859;shmctl;Denial Of Service;False;1;cassandra
+CVE-2016-7911;ioprio_get;Gain privileges, Denial Of Service;False;1;cassandra
+CVE-2018-10124;kill;Overflow, Denial Of Service;False;1;cassandra
+CVE-2009-1338;kill;Bypass a restriction or similar;False;1;cassandra
+CVE-2017-11176;mq_notify;Denial Of Service;False;1;cassandra
+CVE-2010-3877;open_by_handle_at;Obtain Information;True;1;cassandra
+CVE-2014-9903;sched_getattr;Obtain Information;False;1;cassandra
+CVE-2015-7613;msgget, semget, shmget;Gain privileges;False;1;cassandra
+CVE-2013-1858;unshare;Gain privileges;True;1;cassandra
+CVE-2017-14954;waitid;Obtain Information, Bypass a restriction or similar;False;1;cassandra
+CVE-2014-8133;set_thread_area;Bypass a restriction or similar;False;1;cassandra
+CVE-2017-5123;waitid;None;False;1;cassandra

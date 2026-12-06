@@ -1,0 +1,19 @@
+2026-12-05T17:02:37.216495308Z	warn	boltdb not found at configured path, but DOCKER_INFLUXDB_INIT_MODE not specified, skipping setup wrapper	{"system": "docker", "bolt_path": "/var/lib/influxdb2/influxd.bolt"}
+2026-12-05T17:02:37.269520739Z	warn	boltdb not found at configured path, but DOCKER_INFLUXDB_INIT_MODE not specified, skipping setup wrapper	{"system": "docker", "bolt_path": "/var/lib/influxdb2/influxd.bolt"}
+ts=2026-12-05T17:02:37.826533Z lvl=info msg="Welcome to InfluxDB" log_id=16ynN2~l000 version=v2.10.1 commit=db5102ec64 build_date=2026-11-17T20:47:46Z log_level=info
+ts=2026-12-05T17:02:37.826789Z lvl=warn msg="nats-port argument is deprecated and unused" log_id=16ynN2~l000
+ts=2026-12-05T17:02:37.852206Z lvl=info msg=Listening log_id=16ynN2~l000 service=tcp-listener transport=http addr=:8086 port=8086
+ts=2026-12-05T17:02:37.885288Z lvl=info msg="Resources opened" log_id=16ynN2~l000 service=bolt path=/var/lib/influxdb2/influxd.bolt
+ts=2026-12-05T17:02:37.885855Z lvl=info msg="Resources opened" log_id=16ynN2~l000 service=sqlite path=/var/lib/influxdb2/influxd.sqlite
+ts=2026-12-05T17:02:37.894524Z lvl=info msg="Bringing up metadata migrations" log_id=16ynN2~l000 service="KV migrations" migration_count=21
+ts=2026-12-05T17:02:38.794138Z lvl=info msg="Creating authorization store" log_id=16ynN2~l000 store=auth UseHashedTokens=true
+ts=2026-12-05T17:02:38.802037Z lvl=info msg="Bringing up metadata migrations" log_id=16ynN2~l000 service="SQL migrations" migration_count=8
+ts=2026-12-05T17:02:38.967206Z lvl=info msg="Using data dir" log_id=16ynN2~l000 service=storage-engine service=store path=/var/lib/influxdb2/engine/data
+ts=2026-12-05T17:02:38.967605Z lvl=info msg="Compaction settings" log_id=16ynN2~l000 service=storage-engine service=store max_concurrent_compactions=8 compact-throughput=50331648 compact-throughput-burst=50331648
+ts=2026-12-05T17:02:38.967644Z lvl=info msg="Open store (start)" log_id=16ynN2~l000 service=storage-engine service=store op_name=tsdb_open op_event=start
+ts=2026-12-05T17:02:38.968827Z lvl=info msg="Open store (end)" log_id=16ynN2~l000 service=storage-engine service=store op_name=tsdb_open op_event=end op_elapsed=1.184ms
+ts=2026-12-05T17:02:38.970242Z lvl=info msg="Starting retention policy enforcement service" log_id=16ynN2~l000 service=retention check_interval=30m
+ts=2026-12-05T17:02:38.970286Z lvl=info msg="Starting precreation service" log_id=16ynN2~l000 service=shard-precreation check_interval=10m advance_period=30m
+ts=2026-12-05T17:02:38.972928Z lvl=info msg="Starting query controller" log_id=16ynN2~l000 service=storage-reads concurrency_quota=1024 initial_memory_bytes_quota_per_query=9223372036854775807 memory_bytes_quota_per_query=9223372036854775807 max_memory_bytes=0 queue_size=1024
+ts=2026-12-05T17:02:39.015280Z lvl=info msg="Configuring InfluxQL statement executor (zeros indicate unlimited)." log_id=16ynN2~l000 max_select_point=0 max_select_series=0 max_select_buckets=0 max_time_range=0.000ms
+ts=2026-12-05T17:02:39.048277Z lvl=info msg=Starting log_id=16ynN2~l000 service=telemetry interval=8h

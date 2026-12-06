@@ -1,0 +1,56 @@
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:226: SyntaxWarning: invalid escape sequence '\W'
+  imageName = re.sub('\W+','-', tmpimageName)
+/home/gustavo/UC/2Mano/LC-investigacao/Static-Versus-Dynamic-System-Call-Profiling-for-Automated-SECCOMP-Policy-Generation-in-Microservices/confine/confine.py:240: SyntaxWarning: invalid escape sequence '\W'
+  depImageName = re.sub('\W+','-', tmpdepImageName)
+------------------------------------------------------------------------
+////////////////////////////////////////////////////////////////////////
+----->Starting analysis for image: tomcat<-----
+////////////////////////////////////////////////////////////////////////
+
+Cache doesn't exist, must extract binaries and libraries
+--->Starting MONITOR phase:
+Running sysdig multiple times. Run count: 1 from total: 3
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 11
+Container: tomcat extracted psList with 36 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 2 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 11
+Container: tomcat extracted psList with 36 elements
+rmmod: ERROR: Module sysdig_probe is not currently loaded
+Running sysdig multiple times. Run count: 3 from total: 3
+Ran container sleeping for 60 seconds to generate logs and extract execve system calls
+len(psList) from sysdig: 11
+Container: tomcat extracted psList with 36 elements
+Container: tomcat PS List: {'/usr/lib/x86_64-linux-gnu/libcrypto.so.3', '/opt/java/openjdk/lib/libjli.so', '/usr/lib/x86_64-linux-gnu/libapr-1.so.0.7.6', '/usr/lib/x86_64-linux-gnu/libpthread.so.0', '/usr/local/tomcat/native-jni-lib/libtcnative-2.so.0.0.17', '/usr/bin/env', '[vdso]', '/usr/lib/x86_64-linux-gnu/libzstd.so.1.5.7', '/usr/lib/x86_64-linux-gnu/librt.so.1', '/opt/java/openjdk/lib/libextnet.so', '/usr/lib/x86_64-linux-gnu/libdl.so.2', '/opt/java/openjdk/lib/libmanagement_ext.so', '/usr/local/tomcat/bin/bash', '/usr/lib/x86_64-linux-gnu/libm.so.6', '/opt/java/openjdk/bin/bash', '/opt/java/openjdk/lib/server/libjvm.so', '/usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0', '/opt/java/openjdk/lib/libsimdsort.so', '/opt/java/openjdk/lib/libmanagement.so', '/opt/java/openjdk/bin/java', '/usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2', 'uname', 'bash', '/opt/java/openjdk/lib/libzip.so', '/opt/java/openjdk/lib/libnio.so', '/usr/local/bin/bash', '/usr/lib/x86_64-linux-gnu/libz.so.1.3.1', '/usr/local/sbin/bash', 'dirname', '/opt/java/openjdk/lib/libjava.so', '/usr/lib/x86_64-linux-gnu/libc.so.6', '/opt/java/openjdk/lib/libjimage.so', '/usr/sbin/bash', '/usr/lib/x86_64-linux-gnu/libssl.so.3', '/usr/bin/bash', '/opt/java/openjdk/lib/libnet.so'}
+Starting to copy identified binaries and libraries (This can take some time...)
+Finished copying identified binaries and libraries
+<---Finished MONITOR phase
+
+--->Starting Direct Syscall Extraction
+Extracting direct system call invocations
+<---Finished Direct Syscall Extraction
+
+--->Starting ANALYZE phase
+Extracting imported functions and storing in libs.out
+<---Finished ANALYZE phase
+
+--->Starting INTEGRATE phase, extracting the list required system calls
+Traversing libc call graph to identify required system calls
+Generating final system call filter list
+************************************************************************************
+Container Name: tomcat Num of filtered syscalls (original): 106
+************************************************************************************
+<---Finished INTEGRATE phase
+
+--->Validating generated Seccomp profile: results//tomcat.seccomp.json
+************************************************************************************
+Finished validation. Container for image: tomcat was hardened SUCCESSFULLY!
+************************************************************************************
+///////////////////////////////////////////////////////////////////////////////////////
+----->Finished extracting system calls for tomcat, sleeping for 5 seconds<-----
+///////////////////////////////////////////////////////////////////////////////////////
+---------------------------------------------------------------------------------------
+
